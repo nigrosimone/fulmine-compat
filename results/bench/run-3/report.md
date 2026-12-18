@@ -1,17 +1,17 @@
 ### Actual Budget, sync server
 
-Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25.12. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
+Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.34.5. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
 
 | endpoint | Express req/s | fulmine req/s | | Express CPU/req | fulmine CPU/req | CPU change | fixed rate | Express CPU | fulmine CPU | Express p99 | fulmine p99 | Express out | fulmine out |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `health` | 5,271 | 16,219 | 3.06x | 190 us | 62 us | -67% | 2,600/s | 54% | 23% | 1.4 ms | 0.4 ms | 355 B | 356 B |
-| `validate` | 2,231 | 3,099 | 1.39x | 449 us | 322 us | -28% | 1,100/s | 52% | 38% | 2.8 ms | 3.5 ms | 542 B | 520 B |
-| `list-files` | 1,863 | 2,524 | 1.35x | 537 us | 396 us | -26% | 930/s | 53% | 40% | 5.6 ms | 2.4 ms | 704 B | 682 B |
-| `sync-idle` | 769 | 858 | 1.12x | 1,300 us | 1,166 us | -10% | 380/s | 50% | 45% | 6.4 ms | 7.1 ms | 7.9 KB | 7.9 KB |
-| `sync-day` | 371 | 387 | 1.04x | 2,705 us | 2,585 us | -4% | 190/s | 52% | 50% | 26.8 ms | 30.9 ms | 48.3 KB | 48.3 KB |
-| `index` | 1,738 | 14,397 | 8.27x | 575 us | 69 us | -88% | 870/s | 61% | 14% | 4.6 ms | 0.5 ms | 4.8 KB | 4.9 KB |
-| `bundle` | 251 | 379 | 1.48x | 3,982 us | 2,638 us | -32% | 130/s | 65% | 38% | 70.1 ms | 42.4 ms | 1.16 MB | 1.16 MB |
-| `bundle-304` | 3,869 | 8,558 | 2.21x | 258 us | 117 us | -55% | 1,900/s | 59% | 29% | 2.1 ms | 0.7 ms | 660 B | 661 B |
+| `health` | 4,872 | 14,447 | 2.96x | 205 us | 69 us | -66% | 2,400/s | 53% | 23% | 1.4 ms | 0.5 ms | 355 B | 356 B |
+| `validate` | 2,071 | 2,869 | 1.39x | 483 us | 349 us | -28% | 1,000/s | 50% | 37% | 3.1 ms | 2.1 ms | 542 B | 520 B |
+| `list-files` | 1,746 | 2,308 | 1.32x | 574 us | 433 us | -25% | 870/s | 52% | 41% | 3.9 ms | 6.7 ms | 704 B | 682 B |
+| `sync-idle` | 598 | 646 | 1.08x | 1,675 us | 1,548 us | -8% | 300/s | 51% | 47% | 9.1 ms | 9.9 ms | 13.3 KB | 13.2 KB |
+| `sync-day` | 320 | 335 | 1.05x | 3,128 us | 2,984 us | -5% | 160/s | 55% | 51% | 24.0 ms | 24.5 ms | 53.7 KB | 53.7 KB |
+| `index` | 1,644 | 12,880 | 7.95x | 609 us | 78 us | -87% | 820/s | 60% | 14% | 4.5 ms | 0.5 ms | 4.8 KB | 4.9 KB |
+| `bundle` | 237 | 381 | 1.60x | 4,218 us | 2,624 us | -37% | 120/s | 63% | 33% | 67.7 ms | 42.4 ms | 1.16 MB | 1.16 MB |
+| `bundle-304` | 3,623 | 8,236 | 2.28x | 276 us | 121 us | -56% | 1,800/s | 59% | 28% | 2.1 ms | 0.8 ms | 660 B | 661 B |
 
 | endpoint | what it is |
 | --- | --- |
@@ -24,41 +24,41 @@ Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25
 | `bundle` | GET of the main bundle, 1.2 MB: a first visit, a new release, a browser without cache |
 | `bundle-304` | GET of the main bundle with If-None-Match, a returning browser |
 
-Resident memory, idle after seeding and after the run: Express 291 and 400 MB, fulmine 306 and 433 MB.
+Resident memory, idle after seeding and after the run: Express 298 and 399 MB, fulmine 305 and 470 MB.
 
-Noise floor, Express against a second Express in the same conditions: req/s ratio health 1.007, validate 1.001, list-files 0.999, sync-idle 0.993, sync-day 1.000, index 0.984, bundle 0.980, bundle-304 0.990; CPU per request ratio health 0.993, validate 1.001, list-files 1.002, sync-idle 1.006, sync-day 1.000, index 1.016, bundle 1.022, bundle-304 1.010.
+Noise floor, Express against a second Express in the same conditions: req/s ratio health 1.017, validate 1.004, list-files 1.009, sync-idle 1.008, sync-day 0.996, index 0.991, bundle 0.979, bundle-304 0.997; CPU per request ratio health 0.984, validate 0.996, list-files 0.991, sync-idle 0.991, sync-day 1.004, index 1.007, bundle 1.021, bundle-304 1.003.
 
 ### Actual Budget, sync server, with patches/actual.diff
 
-Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25.12. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
+Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.34.5. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
 
 | endpoint | Express req/s | fulmine req/s | | Express CPU/req | fulmine CPU/req | CPU change | fixed rate | Express CPU | fulmine CPU | Express p99 | fulmine p99 | Express out | fulmine out |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `health` | 5,284 | 15,999 | 3.03x | 189 us | 62 us | -67% | 2,600/s | 53% | 23% | 1.4 ms | 0.4 ms | 355 B | 356 B |
-| `validate` | 2,205 | 3,032 | 1.38x | 454 us | 330 us | -27% | 1,100/s | 53% | 39% | 2.8 ms | 2.4 ms | 542 B | 520 B |
-| `list-files` | 1,848 | 2,498 | 1.35x | 541 us | 401 us | -26% | 920/s | 52% | 40% | 3.7 ms | 2.3 ms | 704 B | 682 B |
-| `sync-idle` | 764 | 854 | 1.12x | 1,311 us | 1,170 us | -11% | 380/s | 51% | 46% | 7.4 ms | 6.7 ms | 7.7 KB | 7.8 KB |
-| `sync-day` | 370 | 386 | 1.05x | 2,704 us | 2,591 us | -5% | 180/s | 52% | 49% | 34.5 ms | 26.4 ms | 48.2 KB | 48.2 KB |
-| `index` | 1,729 | 14,683 | 8.52x | 579 us | 68 us | -88% | 860/s | 61% | 14% | 4.5 ms | 0.5 ms | 4.8 KB | 4.9 KB |
-| `bundle` | 263 | 9,382 | 35.76x | 3,807 us | 107 us | -97% | 130/s | 61% | 3% | 66.4 ms | 0.5 ms | 1.16 MB | 216.5 KB |
-| `bundle-304` | 3,865 | 7,749 | 2.01x | 259 us | 129 us | -50% | 1,900/s | 58% | 30% | 2.0 ms | 0.7 ms | 660 B | 683 B |
+| `health` | 4,839 | 14,207 | 2.90x | 206 us | 70 us | -66% | 2,400/s | 54% | 24% | 1.5 ms | 0.5 ms | 355 B | 356 B |
+| `validate` | 2,065 | 2,902 | 1.41x | 485 us | 344 us | -29% | 1,000/s | 50% | 38% | 3.1 ms | 1.8 ms | 542 B | 520 B |
+| `list-files` | 1,722 | 2,279 | 1.35x | 581 us | 439 us | -26% | 860/s | 52% | 40% | 4.4 ms | 2.5 ms | 704 B | 682 B |
+| `sync-idle` | 581 | 644 | 1.11x | 1,722 us | 1,554 us | -10% | 290/s | 50% | 47% | 9.4 ms | 7.1 ms | 13.4 KB | 13.4 KB |
+| `sync-day` | 312 | 336 | 1.07x | 3,216 us | 2,974 us | -7% | 160/s | 55% | 51% | 38.4 ms | 20.7 ms | 53.9 KB | 53.8 KB |
+| `index` | 1,649 | 12,565 | 7.63x | 607 us | 80 us | -87% | 820/s | 60% | 14% | 4.7 ms | 0.5 ms | 4.8 KB | 4.9 KB |
+| `bundle` | 259 | 8,299 | 31.93x | 3,862 us | 121 us | -97% | 130/s | 63% | 3% | 64.3 ms | 0.5 ms | 1.16 MB | 216.6 KB |
+| `bundle-304` | 3,757 | 7,323 | 1.94x | 266 us | 136 us | -49% | 1,900/s | 61% | 31% | 2.2 ms | 0.8 ms | 660 B | 683 B |
 
-Resident memory, idle after seeding and after the run: Express 298 and 474 MB, fulmine 306 and 496 MB.
+Resident memory, idle after seeding and after the run: Express 299 and 472 MB, fulmine 306 and 426 MB.
 
 ### LibreChat, API server
 
-Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25.12. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
+Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.34.5. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
 
 | endpoint | Express req/s | fulmine req/s | | Express CPU/req | fulmine CPU/req | CPU change | fixed rate | Express CPU | fulmine CPU | Express p99 | fulmine p99 | Express out | fulmine out |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `health` | 8,730 | 30,380 | 3.48x | 114 us | 33 us | -71% | 4,400/s | 57% | 21% | 1.2 ms | 0.3 ms | 571 B | 572 B |
-| `index` | 965 | 1,201 | 1.23x | 1,035 us | 831 us | -19% | 480/s | 61% | 50% | 95.7 ms | 4.9 ms | 3.5 KB | 3.5 KB |
-| `bundle` | 678 | 761 | 1.13x | 1,475 us | 1,310 us | -12% | 340/s | 41% | 46% | 88.9 ms | 103.7 ms | 235.1 KB | 234.6 KB |
-| `config` | 375 | 387 | 1.03x | 2,665 us | 2,581 us | -3% | 190/s | 51% | 48% | 141.5 ms | 13.7 ms | 1.3 KB | 1.3 KB |
-| `user` | 717 | 778 | 1.09x | 1,394 us | 1,283 us | -8% | 360/s | 54% | 49% | 10.9 ms | 5.9 ms | 1.1 KB | 1.1 KB |
-| `endpoints` | 653 | 713 | 1.08x | 1,528 us | 1,400 us | -8% | 330/s | 53% | 49% | 8.5 ms | 7.2 ms | 904 B | 905 B |
-| `convos` | 345 | 359 | 1.04x | 2,896 us | 2,779 us | -4% | 170/s | 50% | 48% | 138.5 ms | 87.9 ms | 2.1 KB | 2.1 KB |
-| `messages` | 346 | 367 | 1.06x | 2,886 us | 2,721 us | -6% | 170/s | 52% | 47% | 165.7 ms | 149.9 ms | 4.9 KB | 4.9 KB |
+| `health` | 9,493 | 30,733 | 3.24x | 105 us | 32 us | -69% | 4,700/s | 54% | 22% | 1.1 ms | 0.3 ms | 571 B | 572 B |
+| `index` | 1,058 | 1,157 | 1.09x | 944 us | 864 us | -8% | 530/s | 62% | 61% | 95.1 ms | 90.3 ms | 3.5 KB | 3.5 KB |
+| `bundle` | 735 | 818 | 1.13x | 1,358 us | 1,219 us | -11% | 370/s | 40% | 36% | 99.9 ms | 89.7 ms | 234.3 KB | 234.4 KB |
+| `config` | 425 | 433 | 1.03x | 2,354 us | 2,299 us | -3% | 210/s | 50% | 50% | 116.7 ms | 85.2 ms | 1.3 KB | 1.3 KB |
+| `user` | 783 | 839 | 1.07x | 1,276 us | 1,191 us | -7% | 390/s | 51% | 48% | 6.2 ms | 5.7 ms | 1.1 KB | 1.1 KB |
+| `endpoints` | 720 | 774 | 1.08x | 1,388 us | 1,290 us | -7% | 360/s | 52% | 49% | 8.0 ms | 7.0 ms | 904 B | 905 B |
+| `convos` | 382 | 392 | 1.02x | 2,611 us | 2,549 us | -3% | 190/s | 51% | 51% | 148.7 ms | 162.4 ms | 2.1 KB | 2.1 KB |
+| `messages` | 369 | 387 | 1.05x | 2,704 us | 2,579 us | -5% | 180/s | 50% | 50% | 158.5 ms | 147.8 ms | 4.9 KB | 4.9 KB |
 
 | endpoint | what it is |
 | --- | --- |
@@ -71,24 +71,24 @@ Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25
 | `convos` | GET /api/convos, the sidebar: 25 conversations of 200 |
 | `messages` | GET /api/messages/:id, opening a conversation of 20 messages |
 
-Resident memory, idle after seeding and after the run: Express 426 and 668 MB, fulmine 463 and 735 MB.
+Resident memory, idle after seeding and after the run: Express 426 and 694 MB, fulmine 462 and 722 MB.
 
-Noise floor, Express against a second Express in the same conditions: req/s ratio health 1.008, index 1.003, bundle 1.005, config 0.992, user 0.995, endpoints 1.005, convos 0.998, messages 0.998; CPU per request ratio health 0.991, index 0.995, bundle 0.993, config 1.006, user 1.005, endpoints 0.995, convos 1.001, messages 1.001.
+Noise floor, Express against a second Express in the same conditions: req/s ratio health 0.981, index 1.008, bundle 0.994, config 1.013, user 1.000, endpoints 0.982, convos 0.999, messages 1.005; CPU per request ratio health 1.019, index 0.994, bundle 1.006, config 0.988, user 1.001, endpoints 1.019, convos 1.017, messages 0.998.
 
 ### LibreChat, API server, with patches/librechat.diff
 
-Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.25.12. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
+Neoverse-N2, one core for the server. Node v24.18.1, Express 5.3.0, fulmine 5.34.5. Medians of 5 alternating rounds of 10 s, 50 keep-alive connections, no pipelining.
 
 | endpoint | Express req/s | fulmine req/s | | Express CPU/req | fulmine CPU/req | CPU change | fixed rate | Express CPU | fulmine CPU | Express p99 | fulmine p99 | Express out | fulmine out |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `health` | 8,354 | 30,078 | 3.61x | 119 us | 33 us | -72% | 4,200/s | 55% | 21% | 1.2 ms | 0.3 ms | 571 B | 572 B |
-| `index` | 958 | 2,085 | 2.17x | 1,042 us | 478 us | -54% | 480/s | 62% | 29% | 98.8 ms | 37.0 ms | 3.5 KB | 3.5 KB |
-| `bundle` | 675 | 7,256 | 10.75x | 1,481 us | 138 us | -91% | 340/s | 41% | 9% | 88.9 ms | 0.6 ms | 234.4 KB | 182.3 KB |
-| `config` | 362 | 429 | 1.21x | 2,761 us | 2,283 us | -17% | 180/s | 50% | 40% | 155.7 ms | 132.3 ms | 1.3 KB | 1.3 KB |
-| `user` | 700 | 899 | 1.27x | 1,426 us | 1,110 us | -21% | 350/s | 50% | 39% | 6.8 ms | 4.5 ms | 1.1 KB | 1.1 KB |
-| `endpoints` | 660 | 824 | 1.24x | 1,509 us | 1,211 us | -19% | 330/s | 52% | 41% | 8.3 ms | 5.9 ms | 905 B | 905 B |
-| `convos` | 352 | 423 | 1.21x | 2,835 us | 2,360 us | -17% | 180/s | 52% | 41% | 154.6 ms | 111.5 ms | 2.1 KB | 2.1 KB |
-| `messages` | 344 | 433 | 1.24x | 2,895 us | 2,306 us | -19% | 170/s | 51% | 40% | 161.4 ms | 56.4 ms | 4.9 KB | 4.9 KB |
+| `health` | 9,464 | 30,783 | 3.24x | 106 us | 32 us | -69% | 4,700/s | 54% | 21% | 1.1 ms | 0.3 ms | 571 B | 572 B |
+| `index` | 1,021 | 2,249 | 2.26x | 978 us | 444 us | -56% | 510/s | 59% | 27% | 91.9 ms | 27.4 ms | 3.5 KB | 3.5 KB |
+| `bundle` | 742 | 8,204 | 11.01x | 1,345 us | 122 us | -91% | 370/s | 51% | 8% | 101.9 ms | 0.5 ms | 234.4 KB | 182.4 KB |
+| `config` | 423 | 521 | 1.23x | 2,359 us | 1,916 us | -19% | 210/s | 51% | 41% | 109.2 ms | 118.4 ms | 1.3 KB | 1.3 KB |
+| `user` | 797 | 1,020 | 1.27x | 1,254 us | 980 us | -22% | 400/s | 52% | 41% | 7.0 ms | 4.5 ms | 1.1 KB | 1.1 KB |
+| `endpoints` | 728 | 888 | 1.24x | 1,374 us | 1,123 us | -19% | 360/s | 52% | 40% | 7.8 ms | 5.5 ms | 904 B | 905 B |
+| `convos` | 380 | 458 | 1.22x | 2,626 us | 2,182 us | -18% | 190/s | 50% | 39% | 148.6 ms | 94.9 ms | 2.1 KB | 2.1 KB |
+| `messages` | 372 | 472 | 1.26x | 2,685 us | 2,116 us | -21% | 190/s | 52% | 44% | 149.8 ms | 122.3 ms | 4.9 KB | 4.9 KB |
 
-Resident memory, idle after seeding and after the run: Express 425 and 672 MB, fulmine 468 and 665 MB.
+Resident memory, idle after seeding and after the run: Express 425 and 660 MB, fulmine 468 and 642 MB.
 

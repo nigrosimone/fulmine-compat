@@ -2,11 +2,11 @@
   "project": "librechat",
   "title": "LibreChat, API server",
   "env": {
-    "date": "2026-10-28T19:13:01.079Z",
+    "date": "2026-12-18T07:51:44.283Z",
     "cpu": "Neoverse-N2",
-    "kernel": "7.0.0-1017-azure",
+    "kernel": "7.0.0-1020-azure",
     "node": "v24.18.1",
-    "fulmine": "5.25.12",
+    "fulmine": "5.34.5",
     "express": "5.3.0",
     "nodeFlags": [
       "--no-memory-reducer"
@@ -35,7 +35,7 @@
     {
       "name": "health",
       "what": "GET /health, the container health check",
-      "date": "2026-10-28T19:13:01.092Z",
+      "date": "2026-12-18T07:51:44.296Z",
       "check": {
         "seen": {
           "express": {
@@ -54,425 +54,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 84079,
-            "rps": 8324.62,
+            "requests": 94642,
+            "rps": 9463.69,
             "bad": 0,
-            "bytes": 48014295.04,
+            "bytes": 54043607.04,
             "socketErrors": 0,
             "latency": {
-              "p50": 5.89,
-              "p90": 6.2,
-              "p99": 9.39
+              "p50": 5.18,
+              "p90": 5.48,
+              "p99": 8.34
             },
-            "cpuMs": 10080,
-            "cpuShare": 0.9970862663397828,
-            "usPerReq": 119.8872488968708,
-            "bytesPerReq": 571.0616805623283,
-            "instrPerReq": 161373.17686937284,
-            "rss": 428
+            "cpuMs": 9990,
+            "cpuShare": 0.9981583294398955,
+            "usPerReq": 105.5556729570381,
+            "bytesPerReq": 571.0319629762685,
+            "instrPerReq": 160737.11617463705,
+            "rss": 429
           },
           "fulmine-tuned": {
-            "requests": 303888,
-            "rps": 30086.74,
+            "requests": 309465,
+            "rps": 30640.71,
             "bad": 0,
-            "bytes": 173822443.52,
+            "bytes": 177010114.56,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.62,
+              "p90": 1.68,
+              "p99": 2.23
+            },
+            "cpuMs": 10080,
+            "cpuShare": 0.9974263426880311,
+            "usPerReq": 32.57234259124618,
+            "bytesPerReq": 571.9875092821483,
+            "instrPerReq": 40684.238172329664,
+            "rss": 477
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 307401,
+            "rps": 30434.27,
+            "bad": 0,
+            "bytes": 175835709.44,
             "socketErrors": 0,
             "latency": {
               "p50": 1.64,
-              "p90": 1.69,
-              "p99": 2.27
-            },
-            "cpuMs": 10060,
-            "cpuShare": 0.9952993170809139,
-            "usPerReq": 33.1043015847944,
-            "bytesPerReq": 571.9950887168957,
-            "instrPerReq": 39410.60683212236,
-            "rss": 468
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 303791,
-            "rps": 30077.83,
-            "bad": 0,
-            "bytes": 173770014.72,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.65,
-              "p90": 1.69,
-              "p99": 1.9
-            },
-            "cpuMs": 10070,
-            "cpuShare": 0.9963433975679741,
-            "usPerReq": 33.14778910500969,
-            "bytesPerReq": 572.005144062859,
-            "instrPerReq": 39297.71372094631,
-            "rss": 468
-          },
-          "express": {
-            "requests": 84780,
-            "rps": 8394.06,
-            "bad": 0,
-            "bytes": 48412753.92,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 5.91,
-              "p90": 6.14,
-              "p99": 8.09
-            },
-            "cpuMs": 10080,
-            "cpuShare": 0.997162883145537,
-            "usPerReq": 118.895966029724,
-            "bytesPerReq": 571.039796178344,
-            "instrPerReq": 157882.36003774474,
-            "rss": 428
-          }
-        },
-        {
-          "express": {
-            "requests": 83912,
-            "rps": 8308.04,
-            "bad": 0,
-            "bytes": 47909437.44,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 5.97,
-              "p90": 6.18,
-              "p99": 8.29
-            },
-            "cpuMs": 10080,
-            "cpuShare": 0.99714808465947,
-            "usPerReq": 120.1258461245114,
-            "bytesPerReq": 570.9485823243398,
-            "instrPerReq": 157910.84176279913,
-            "rss": 428
-          },
-          "fulmine-tuned": {
-            "requests": 300610,
-            "rps": 30059.67,
-            "bad": 0,
-            "bytes": 171945492.48,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.65,
-              "p90": 1.71,
-              "p99": 1.92
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9972985341192506,
-            "usPerReq": 33.19916170453411,
-            "bytesPerReq": 571.9885981171617,
-            "instrPerReq": 39334.3488074249,
-            "rss": 468
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 304886,
-            "rps": 30186.22,
-            "bad": 0,
-            "bytes": 174399160.32,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.65,
-              "p90": 1.69,
+              "p90": 1.7,
               "p99": 1.89
             },
             "cpuMs": 10080,
-            "cpuShare": 0.9973417041219896,
-            "usPerReq": 33.061537755095344,
-            "bytesPerReq": 572.0143277159332,
-            "instrPerReq": 39311.261435421766,
-            "rss": 468
+            "cpuShare": 0.9973361138547046,
+            "usPerReq": 32.791044921779694,
+            "bytesPerReq": 572.0076038789724,
+            "instrPerReq": 40596.510183766484,
+            "rss": 477
           },
           "express": {
-            "requests": 84370,
-            "rps": 8353.52,
+            "requests": 94902,
+            "rps": 9489.94,
             "bad": 0,
-            "bytes": 48171581.44,
+            "bytes": 54190407.68,
             "socketErrors": 0,
             "latency": {
-              "p50": 5.92,
-              "p90": 6.1,
-              "p99": 8.21
+              "p50": 5.22,
+              "p90": 5.48,
+              "p99": 7.07
             },
-            "cpuMs": 10070,
-            "cpuShare": 0.9962142006447585,
-            "usPerReq": 119.35522105013631,
-            "bytesPerReq": 570.9562811425862,
-            "instrPerReq": 158208.90731302596,
+            "cpuMs": 9990,
+            "cpuShare": 0.9982295285171685,
+            "usPerReq": 105.26648542707214,
+            "bytesPerReq": 571.0143904238056,
+            "instrPerReq": 157632.2779077364,
             "rss": 429
           }
         },
         {
           "express": {
-            "requests": 84025,
-            "rps": 8401.34,
+            "requests": 95387,
+            "rps": 9444.22,
             "bad": 0,
-            "bytes": 47982837.76,
+            "bytes": 54463037.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 5.9,
-              "p90": 6.08,
-              "p99": 8.14
+              "p50": 5.23,
+              "p90": 5.47,
+              "p99": 7.13
             },
-            "cpuMs": 9980,
-            "cpuShare": 0.9970265628861867,
-            "usPerReq": 118.77417435287117,
-            "bytesPerReq": 571.054302409997,
-            "instrPerReq": 157886.80021422196,
-            "rss": 430
+            "cpuMs": 10080,
+            "cpuShare": 0.9972395466521996,
+            "usPerReq": 105.67477748540158,
+            "bytesPerReq": 570.969182802688,
+            "instrPerReq": 157841.06398146498,
+            "rss": 429
           },
           "fulmine-tuned": {
-            "requests": 303272,
-            "rps": 30027.54,
+            "requests": 307856,
+            "rps": 30782.91,
             "bad": 0,
-            "bytes": 173476413.44,
+            "bytes": 176097853.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.65,
-              "p90": 1.7,
-              "p99": 1.91
+              "p50": 1.61,
+              "p90": 1.69,
+              "p99": 1.8
             },
-            "cpuMs": 10070,
-            "cpuShare": 0.9962936046586474,
-            "usPerReq": 33.20451607797621,
-            "bytesPerReq": 572.0159244506582,
-            "instrPerReq": 39307.49701917751,
-            "rss": 468
+            "cpuMs": 9990,
+            "cpuShare": 0.9983082261082895,
+            "usPerReq": 32.45023647419573,
+            "bytesPerReq": 572.0137123850112,
+            "instrPerReq": 40592.777412166724,
+            "rss": 477
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 311617,
+            "rps": 30853.73,
+            "bad": 0,
+            "bytes": 178247434.24,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.61,
+              "p90": 1.67,
+              "p99": 1.78
+            },
+            "cpuMs": 10090,
+            "cpuShare": 0.9984323436646849,
+            "usPerReq": 32.37949149115742,
+            "bytesPerReq": 572.0080555297047,
+            "instrPerReq": 40592.054120924084,
+            "rss": 477
+          },
+          "express": {
+            "requests": 94110,
+            "rps": 9317.7,
+            "bad": 0,
+            "bytes": 53739520,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 5.25,
+              "p90": 5.71,
+              "p99": 7.35
+            },
+            "cpuMs": 10080,
+            "cpuShare": 0.9972712954673565,
+            "usPerReq": 107.10870258208479,
+            "bytesPerReq": 571.0287960896823,
+            "instrPerReq": 157960.95904792263,
+            "rss": 430
+          }
+        },
+        {
+          "express": {
+            "requests": 96132,
+            "rps": 9611.2,
+            "bad": 0,
+            "bytes": 54892953.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 5.15,
+              "p90": 5.4,
+              "p99": 6.8
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9980553208772938,
+            "usPerReq": 103.91961053551367,
+            "bytesPerReq": 571.0164523779803,
+            "instrPerReq": 157566.36471726376,
+            "rss": 431
+          },
+          "fulmine-tuned": {
+            "requests": 313523,
+            "rps": 31041.26,
+            "bad": 0,
+            "bytes": 179337953.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.6,
+              "p90": 1.65,
+              "p99": 1.75
+            },
+            "cpuMs": 10100,
+            "cpuShare": 0.9993825803534212,
+            "usPerReq": 32.21454247375791,
+            "bytesPerReq": 572.0089220886506,
+            "instrPerReq": 40614.540371838746,
+            "rss": 477
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 43030,
-            "rps": 4300.07,
+            "requests": 47860,
+            "rps": 4784.14,
             "bad": 0,
-            "bytes": 24568135.68,
+            "bytes": 27325890.56,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.308,
-              "p90": 0.721,
-              "p99": 1.2
+              "p50": 0.292,
+              "p90": 0.627,
+              "p99": 1.05
             },
-            "cpuMs": 5700,
-            "cpuShare": 0.5692258586383564,
-            "usPerReq": 132.46572158958867,
-            "bytesPerReq": 570.9536528003719,
-            "instrPerReq": 159015.0335812224,
-            "rss": 430
-          },
-          "fulmine-tuned": {
-            "requests": 43289,
-            "rps": 4324.58,
-            "bad": 0,
-            "bytes": 24756879.36,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.108,
-              "p90": 0.18,
-              "p99": 0.278
-            },
-            "cpuMs": 2100,
-            "cpuShare": 0.20965311596307645,
-            "usPerReq": 48.511169119175776,
-            "bytesPerReq": 571.8976959504724,
-            "instrPerReq": 41090.81919194252,
-            "rss": 468
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 43380,
-            "rps": 4334.86,
-            "bad": 0,
-            "bytes": 24809308.16,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.107,
-              "p90": 0.181,
-              "p99": 0.28500000000000003
-            },
-            "cpuMs": 2080,
-            "cpuShare": 0.20771246411366567,
-            "usPerReq": 47.9483633010604,
-            "bytesPerReq": 571.9065965882895,
-            "instrPerReq": 41309.16406177962,
-            "rss": 468
-          },
-          "express": {
-            "requests": 42466,
-            "rps": 4244.47,
-            "bad": 0,
-            "bytes": 24243077.12,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.28700000000000003,
-              "p90": 0.6940000000000001,
-              "p99": 1.15
-            },
-            "cpuMs": 5550,
-            "cpuShare": 0.5543576009325255,
-            "usPerReq": 130.69278952573825,
-            "bytesPerReq": 570.8820496397118,
-            "instrPerReq": 159070.02635049215,
-            "rss": 430
-          }
-        },
-        {
-          "express": {
-            "requests": 42382,
-            "rps": 4235.05,
-            "bad": 0,
-            "bytes": 24201134.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.28500000000000003,
-              "p90": 0.676,
-              "p99": 1.1
-            },
-            "cpuMs": 5550,
-            "cpuShare": 0.5542201959456529,
-            "usPerReq": 130.95181916851493,
-            "bytesPerReq": 571.023879949035,
-            "instrPerReq": 159021.02411401065,
+            "cpuMs": 5430,
+            "cpuShare": 0.5424834973935048,
+            "usPerReq": 113.45591307981613,
+            "bytesPerReq": 570.954671124112,
+            "instrPerReq": 159359.282218972,
             "rss": 431
           },
           "fulmine-tuned": {
-            "requests": 43370,
-            "rps": 4334.03,
+            "requests": 48928,
+            "rps": 4890.91,
             "bad": 0,
-            "bytes": 24809308.16,
+            "bytes": 27986493.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.106,
+              "p50": 0.098,
+              "p90": 0.176,
+              "p99": 0.27
+            },
+            "cpuMs": 2090,
+            "cpuShare": 0.20880470735846238,
+            "usPerReq": 42.71582733812949,
+            "bytesPerReq": 571.9934074558536,
+            "instrPerReq": 42269.17793492479,
+            "rss": 477
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 48599,
+            "rps": 4857.17,
+            "bad": 0,
+            "bytes": 27797749.76,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.098,
               "p90": 0.18,
               "p99": 0.281
             },
-            "cpuMs": 2050,
-            "cpuShare": 0.20472927294977364,
-            "usPerReq": 47.26769656444547,
-            "bytesPerReq": 572.0384634540005,
-            "instrPerReq": 41029.87673507033,
-            "rss": 468
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 43219,
-            "rps": 4318.36,
-            "bad": 0,
-            "bytes": 24725422.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.108,
-              "p90": 0.184,
-              "p99": 0.292
-            },
             "cpuMs": 2110,
-            "cpuShare": 0.21068352166365945,
-            "usPerReq": 48.821120340590944,
-            "bytesPerReq": 572.096116985585,
-            "instrPerReq": 41480.49698049469,
-            "rss": 468
+            "cpuShare": 0.21076055036522617,
+            "usPerReq": 43.416531204345766,
+            "bytesPerReq": 571.9819288462726,
+            "instrPerReq": 42494.004773760775,
+            "rss": 477
           },
           "express": {
-            "requests": 42378,
-            "rps": 4234.72,
+            "requests": 48105,
+            "rps": 4808.44,
             "bad": 0,
-            "bytes": 24201134.08,
+            "bytes": 27472691.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.295,
-              "p90": 0.6970000000000001,
-              "p99": 1.17
+              "p50": 0.294,
+              "p90": 0.638,
+              "p99": 1.1
             },
-            "cpuMs": 5570,
-            "cpuShare": 0.5562320382919556,
-            "usPerReq": 131.43612251640002,
-            "bytesPerReq": 571.0777780924064,
-            "instrPerReq": 159147.2250696116,
-            "rss": 431
+            "cpuMs": 5450,
+            "cpuShare": 0.5444444390399589,
+            "usPerReq": 113.29383639954267,
+            "bytesPerReq": 571.0984554620102,
+            "instrPerReq": 158742.10300384575,
+            "rss": 432
           }
         },
         {
           "express": {
-            "requests": 42221,
-            "rps": 4219.86,
+            "requests": 47953,
+            "rps": 4793.24,
             "bad": 0,
-            "bytes": 24106762.24,
+            "bytes": 27378319.36,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.28300000000000003,
-              "p90": 0.684,
-              "p99": 1.14
+              "p50": 0.296,
+              "p90": 0.636,
+              "p99": 1.05
             },
-            "cpuMs": 5470,
-            "cpuShare": 0.5463498334268452,
-            "usPerReq": 129.5563818952654,
-            "bytesPerReq": 570.9661599677885,
-            "instrPerReq": 159293.15276758012,
+            "cpuMs": 5490,
+            "cpuShare": 0.5484151877575857,
+            "usPerReq": 114.48710195399663,
+            "bytesPerReq": 570.9406994348633,
+            "instrPerReq": 158820.8577148458,
             "rss": 432
           },
           "fulmine-tuned": {
-            "requests": 43463,
-            "rps": 4341.79,
+            "requests": 48819,
+            "rps": 4878.08,
             "bad": 0,
-            "bytes": 24861736.96,
+            "bytes": 27923578.88,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.105,
-              "p90": 0.177,
-              "p99": 0.274
+              "p50": 0.099,
+              "p90": 0.182,
+              "p99": 0.28300000000000003
             },
-            "cpuMs": 2070,
-            "cpuShare": 0.20664806254091597,
-            "usPerReq": 47.62671697765916,
-            "bytesPerReq": 572.0207293560039,
-            "instrPerReq": 41634.81276027886,
-            "rss": 468
+            "cpuMs": 2150,
+            "cpuShare": 0.21470869080606034,
+            "usPerReq": 44.04023023822692,
+            "bytesPerReq": 571.9817874188328,
+            "instrPerReq": 42249.305106618325,
+            "rss": 477
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 48144,
+            "rps": 4810.46,
+            "bad": 0,
+            "bytes": 27535605.76,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.1,
+              "p90": 0.181,
+              "p99": 0.28300000000000003
+            },
+            "cpuMs": 2140,
+            "cpuShare": 0.21369933614640738,
+            "usPerReq": 44.449983383183785,
+            "bytesPerReq": 571.9426254569624,
+            "instrPerReq": 42590.276005317384,
+            "rss": 477
+          },
+          "express": {
+            "requests": 47568,
+            "rps": 4754.01,
+            "bad": 0,
+            "bytes": 27158118.4,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.289,
+              "p90": 0.63,
+              "p99": 1.04
+            },
+            "cpuMs": 5440,
+            "cpuShare": 0.5433620735276524,
+            "usPerReq": 114.36259670366633,
+            "bytesPerReq": 570.9325260679448,
+            "instrPerReq": 158858.62178355196,
+            "rss": 432
+          }
+        },
+        {
+          "express": {
+            "requests": 47710,
+            "rps": 4766.27,
+            "bad": 0,
+            "bytes": 27242004.48,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.298,
+              "p90": 0.645,
+              "p99": 1.06
+            },
+            "cpuMs": 5490,
+            "cpuShare": 0.5481241602425234,
+            "usPerReq": 115.07021588765458,
+            "bytesPerReq": 570.9915003143996,
+            "instrPerReq": 159175.38910081744,
+            "rss": 433
+          },
+          "fulmine-tuned": {
+            "requests": 48641,
+            "rps": 4860.73,
+            "bad": 0,
+            "bytes": 27818721.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.101,
+              "p90": 0.184,
+              "p99": 0.28600000000000003
+            },
+            "cpuMs": 2170,
+            "cpuShare": 0.21671933515440783,
+            "usPerReq": 44.61256964289385,
+            "bytesPerReq": 571.9191891614071,
+            "instrPerReq": 42833.49651528546,
+            "rss": 477
           }
         }
       ],
-      "rate": 4200,
+      "rate": 4700,
       "summary": {
         "rps": {
-          "express": 8353.52,
-          "fulmine-tuned": 30077.83,
-          "ratio": 3.613592832722014
+          "express": 9463.69,
+          "fulmine-tuned": 30782.91,
+          "ratio": 3.237712773770062
         },
         "usPerReq": {
-          "express": 119.35522105013631,
-          "fulmine-tuned": 33.14778910500969,
-          "ratio": 0.27700118573956245
+          "express": 105.5556729570381,
+          "fulmine-tuned": 32.45023647419573,
+          "ratio": 0.3085797444965687
         },
         "instrPerReq": {
-          "express": 157910.84176279913,
-          "fulmine-tuned": 39311.261435421766
+          "express": 157841.06398146498,
+          "fulmine-tuned": 40596.510183766484
         },
         "bytesPerReq": {
-          "express": 571.039796178344,
-          "fulmine-tuned": 572.005144062859
+          "express": 571.0164523779803,
+          "fulmine-tuned": 572.0080555297047
         },
         "fixed": {
-          "rate": 4200,
+          "rate": 4700,
           "cpuShare": {
-            "express": 0.5543576009325255,
-            "fulmine-tuned": 0.20771246411366567,
-            "ratio": 0.3746903871512853
+            "express": 0.5444444390399589,
+            "fulmine-tuned": 0.21369933614640738,
+            "ratio": 0.3915075577756745
           },
           "usPerReq": {
-            "express": 130.95181916851493,
-            "fulmine-tuned": 47.9483633010604
+            "express": 114.36259670366633,
+            "fulmine-tuned": 44.04023023822692
           },
           "p50": {
-            "express": 0.28700000000000003,
-            "fulmine-tuned": 0.107
+            "express": 0.294,
+            "fulmine-tuned": 0.099
           },
           "p99": {
-            "express": 1.15,
-            "fulmine-tuned": 0.281
+            "express": 1.05,
+            "fulmine-tuned": 0.28300000000000003
           }
         },
         "bad": 0
@@ -481,18 +481,18 @@
     {
       "name": "index",
       "what": "GET /, the page, with a CSP nonce of its own each time",
-      "date": "2026-10-28T19:16:35.637Z",
+      "date": "2026-12-18T07:55:18.549Z",
       "check": {
         "seen": {
           "express": {
             "status": 200,
-            "bytes": 2803,
+            "bytes": 2802,
             "type": "text/html; charset=utf-8",
             "encoding": "br"
           },
           "fulmine-tuned": {
             "status": 200,
-            "bytes": 2803,
+            "bytes": 2802,
             "type": "text/html; charset=utf-8",
             "encoding": "br"
           }
@@ -502,425 +502,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 9100,
-            "rps": 909.31,
+            "requests": 9690,
+            "rps": 968.16,
             "bad": 0,
-            "bytes": 32883343.36,
+            "bytes": 35001466.88,
             "socketErrors": 0,
             "latency": {
-              "p50": 48.66,
-              "p90": 77.15,
-              "p99": 196.88
+              "p50": 45.6,
+              "p90": 74.91,
+              "p99": 184.46
             },
             "cpuMs": 9990,
-            "cpuShare": 0.997212482066594,
-            "usPerReq": 1097.8021978021977,
-            "bytesPerReq": 3613.5542153846154,
-            "instrPerReq": 3017934.702747253,
-            "rss": 527
+            "cpuShare": 0.9970989640194652,
+            "usPerReq": 1030.9597523219813,
+            "bytesPerReq": 3612.12248503612,
+            "instrPerReq": 3063661.9955624356,
+            "rss": 526
           },
           "fulmine-tuned": {
-            "requests": 19593,
-            "rps": 1958.72,
+            "requests": 22048,
+            "rps": 2204.15,
             "bad": 0,
-            "bytes": 70453821.44,
+            "bytes": 79261859.84,
             "socketErrors": 0,
             "latency": {
-              "p50": 22.13,
-              "p90": 37.81,
-              "p99": 142.17
+              "p50": 20.17,
+              "p90": 27.45,
+              "p99": 111.9
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9979073799333567,
+            "usPerReq": 453.1023222060958,
+            "bytesPerReq": 3594.9682438316404,
+            "instrPerReq": 1748449.270591437,
+            "rss": 519
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 21948,
+            "rps": 2194.53,
+            "bad": 0,
+            "bytes": 78905344,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 20.31,
+              "p90": 29.75,
+              "p99": 112.04
             },
             "cpuMs": 9980,
-            "cpuShare": 0.9967912061564851,
-            "usPerReq": 509.36558975144186,
-            "bytesPerReq": 3595.866964732302,
-            "instrPerReq": 1768517.9564130045,
-            "rss": 507
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 20314,
-            "rps": 2030.69,
-            "bad": 0,
-            "bytes": 73054289.92,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 21.71,
-              "p90": 35.45,
-              "p99": 124.89
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9978011821907691,
-            "usPerReq": 491.7790686226248,
-            "bytesPerReq": 3596.253318893374,
-            "instrPerReq": 1770511.0578911095,
-            "rss": 507
+            "cpuShare": 0.9970827283597995,
+            "usPerReq": 454.7111354109714,
+            "bytesPerReq": 3595.104064151631,
+            "instrPerReq": 1763826.3696008748,
+            "rss": 519
           },
           "express": {
-            "requests": 9553,
-            "rps": 954.78,
+            "requests": 10020,
+            "rps": 1001.18,
             "bad": 0,
-            "bytes": 34519121.92,
+            "bytes": 36196843.52,
             "socketErrors": 0,
             "latency": {
-              "p50": 46.99,
-              "p90": 73.77,
-              "p99": 173.39
+              "p50": 44.11,
+              "p90": 75.61,
+              "p99": 154.07
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9975914783454325,
-            "usPerReq": 1045.7447922118706,
-            "bytesPerReq": 3613.43263058725,
-            "instrPerReq": 2856893.7724275095,
-            "rss": 532
+            "cpuMs": 9850,
+            "cpuShare": 0.9833892223196249,
+            "usPerReq": 983.0339321357285,
+            "bytesPerReq": 3612.459433133733,
+            "instrPerReq": 2914011.352295409,
+            "rss": 533
           }
         },
         {
           "express": {
-            "requests": 9585,
-            "rps": 957.81,
+            "requests": 10381,
+            "rps": 1037.27,
             "bad": 0,
-            "bytes": 34634465.28,
+            "bytes": 37497077.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 46.3,
-              "p90": 74.15,
-              "p99": 173.87
+              "p50": 43.76,
+              "p90": 66.92,
+              "p99": 159.33
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9973182185979007,
-            "usPerReq": 1042.2535211267605,
-            "bytesPerReq": 3613.4027417840375,
-            "instrPerReq": 2918149.7371935314,
-            "rss": 536
+            "cpuMs": 9980,
+            "cpuShare": 0.9963601953722563,
+            "usPerReq": 961.3717368268952,
+            "bytesPerReq": 3612.087251709854,
+            "instrPerReq": 2815822.9274636353,
+            "rss": 535
           },
           "fulmine-tuned": {
-            "requests": 21703,
-            "rps": 2169.49,
+            "requests": 22500,
+            "rps": 2249.05,
             "bad": 0,
-            "bytes": 78045511.68,
+            "bytes": 80887152.64,
             "socketErrors": 0,
             "latency": {
-              "p50": 21.78,
-              "p90": 23.65,
-              "p99": 105.45
+              "p50": 20.12,
+              "p90": 24.11,
+              "p99": 107.82
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9977796132605675,
-            "usPerReq": 460.30502695479885,
-            "bytesPerReq": 3596.0702059623095,
-            "instrPerReq": 1598885.0668571165,
-            "rss": 507
+            "cpuShare": 0.9977668923251968,
+            "usPerReq": 444,
+            "bytesPerReq": 3594.984561777778,
+            "instrPerReq": 1722116.6543111112,
+            "rss": 519
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 20860,
-            "rps": 2085.15,
+            "requests": 23573,
+            "rps": 2333.95,
             "bad": 0,
-            "bytes": 75015127.04,
+            "bytes": 84745912.32,
             "socketErrors": 0,
             "latency": {
-              "p50": 21.86,
-              "p90": 24.46,
-              "p99": 119.79
+              "p50": 19.99,
+              "p90": 21.52,
+              "p99": 98.82
             },
-            "cpuMs": 9970,
-            "cpuShare": 0.9957553401783371,
-            "usPerReq": 477.94822627037394,
-            "bytesPerReq": 3596.123060402685,
-            "instrPerReq": 1680131.6227708533,
-            "rss": 508
+            "cpuMs": 10080,
+            "cpuShare": 0.9971881080991015,
+            "usPerReq": 427.6078564459339,
+            "bytesPerReq": 3595.0414592966526,
+            "instrPerReq": 1639996.5741314215,
+            "rss": 519
           },
           "express": {
-            "requests": 9631,
-            "rps": 962.72,
+            "requests": 10218,
+            "rps": 1021.16,
             "bad": 0,
-            "bytes": 34791751.68,
+            "bytes": 36909875.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 46.54,
-              "p90": 73.42,
-              "p99": 177.6
+              "p50": 43.52,
+              "p90": 72.46,
+              "p99": 160.95
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9977049059003684,
-            "usPerReq": 1037.275464645416,
-            "bytesPerReq": 3612.475514484477,
-            "instrPerReq": 2816575.3101443257,
-            "rss": 537
+            "cpuShare": 0.9975786672727351,
+            "usPerReq": 977.6864357017029,
+            "bytesPerReq": 3612.24067332159,
+            "instrPerReq": 2950386.210510863,
+            "rss": 538
           }
         },
         {
           "express": {
-            "requests": 9733,
-            "rps": 972.98,
+            "requests": 10441,
+            "rps": 1043.51,
             "bad": 0,
-            "bytes": 35169239.04,
+            "bytes": 37717278.72,
             "socketErrors": 0,
             "latency": {
-              "p50": 46.14,
-              "p90": 71.93,
-              "p99": 175.36
+              "p50": 43,
+              "p90": 67.64,
+              "p99": 162.98
             },
             "cpuMs": 9990,
-            "cpuShare": 0.997682875728767,
-            "usPerReq": 1026.405013870338,
-            "bytesPerReq": 3613.4017301962394,
-            "instrPerReq": 2811788.0501387035,
-            "rss": 534
+            "cpuShare": 0.9976098138647732,
+            "usPerReq": 956.804903744852,
+            "bytesPerReq": 3612.4201436644,
+            "instrPerReq": 2843286.444401877,
+            "rss": 540
           },
           "fulmine-tuned": {
-            "requests": 21616,
-            "rps": 2161.19,
+            "requests": 23539,
+            "rps": 2353.69,
             "bad": 0,
-            "bytes": 77730938.88,
+            "bytes": 84620083.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 21.79,
-              "p90": 23.55,
-              "p99": 110.42
+              "p50": 20.15,
+              "p90": 21.33,
+              "p99": 96.27
             },
-            "cpuMs": 9950,
-            "cpuShare": 0.9939419787806368,
-            "usPerReq": 460.30717986676535,
-            "bytesPerReq": 3595.990880829015,
-            "instrPerReq": 1600506.0237324205,
-            "rss": 508
+            "cpuMs": 9980,
+            "cpuShare": 0.9971033695520571,
+            "usPerReq": 423.97722927906875,
+            "bytesPerReq": 3594.888618887803,
+            "instrPerReq": 1605513.0478779897,
+            "rss": 519
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 4594,
-            "rps": 459.14,
+            "requests": 4627,
+            "rps": 462.45,
             "bad": 0,
-            "bytes": 16598958.08,
+            "bytes": 16714301.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.76,
-              "p90": 3.88,
-              "p99": 89.7
+              "p50": 1.8,
+              "p90": 35.81,
+              "p99": 91.92
             },
-            "cpuMs": 5590,
-            "cpuShare": 0.5582464683661408,
-            "usPerReq": 1216.804527644754,
-            "bytesPerReq": 3613.181993905094,
-            "instrPerReq": 2713386.7231171094,
-            "rss": 537
+            "cpuMs": 5930,
+            "cpuShare": 0.5922622433246948,
+            "usPerReq": 1281.6079533174843,
+            "bytesPerReq": 3612.340920682948,
+            "instrPerReq": 3696950.5751026585,
+            "rss": 532
           },
           "fulmine-tuned": {
-            "requests": 4805,
-            "rps": 480.16,
+            "requests": 5166,
+            "rps": 516.36,
             "bad": 0,
-            "bytes": 17280532.48,
+            "bytes": 18570280.96,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.492,
-              "p90": 1.04,
-              "p99": 37.02
+              "p50": 0.452,
+              "p90": 1.22,
+              "p99": 27.42
             },
-            "cpuMs": 2910,
-            "cpuShare": 0.29059329318228816,
-            "usPerReq": 605.6191467221644,
-            "bytesPerReq": 3596.3647200832465,
-            "instrPerReq": 2163767.775858481,
-            "rss": 508
+            "cpuMs": 2970,
+            "cpuShare": 0.2966705796583824,
+            "usPerReq": 574.9128919860627,
+            "bytesPerReq": 3594.7117615176153,
+            "instrPerReq": 2294412.2766163377,
+            "rss": 519
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 4679,
-            "rps": 467.45,
+            "requests": 5113,
+            "rps": 510.86,
             "bad": 0,
-            "bytes": 16829644.8,
+            "bytes": 18381537.28,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.503,
-              "p90": 1.3,
-              "p99": 44.26
+              "p50": 0.448,
+              "p90": 0.91,
+              "p99": 28.91
             },
-            "cpuMs": 3100,
-            "cpuShare": 0.309467025212566,
-            "usPerReq": 662.5347296430862,
-            "bytesPerReq": 3596.8465056636037,
-            "instrPerReq": 2359836.0290660397,
-            "rss": 508
+            "cpuMs": 2810,
+            "cpuShare": 0.28058079450418844,
+            "usPerReq": 549.5795032270682,
+            "bytesPerReq": 3595.0591198904754,
+            "instrPerReq": 2143033.9051437513,
+            "rss": 519
           },
           "express": {
-            "requests": 4422,
-            "rps": 441.94,
+            "requests": 4768,
+            "rps": 476.34,
             "bad": 0,
-            "bytes": 15980298.24,
+            "bytes": 17217617.92,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.91,
-              "p90": 22.21,
-              "p99": 102.29
+              "p50": 1.75,
+              "p90": 20.01,
+              "p99": 90.25
             },
-            "cpuMs": 6180,
-            "cpuShare": 0.6171485619717213,
-            "usPerReq": 1397.5576662143826,
-            "bytesPerReq": 3613.816879240163,
-            "instrPerReq": 3712635.978064224,
-            "rss": 537
+            "cpuMs": 6050,
+            "cpuShare": 0.6039652993324576,
+            "usPerReq": 1268.8758389261745,
+            "bytesPerReq": 3611.077583892618,
+            "instrPerReq": 3753122.4523909395,
+            "rss": 532
           }
         },
         {
           "express": {
-            "requests": 4445,
-            "rps": 444.2,
+            "requests": 4704,
+            "rps": 470.11,
             "bad": 0,
-            "bytes": 16064184.32,
+            "bytes": 16986931.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.91,
-              "p90": 21.14,
-              "p99": 110.52
+              "p50": 1.68,
+              "p90": 7.5,
+              "p99": 89.41
             },
-            "cpuMs": 6210,
-            "cpuShare": 0.6200937909652816,
-            "usPerReq": 1397.0753655793026,
-            "bytesPerReq": 3613.9897232845897,
-            "instrPerReq": 3844600.1880764905,
-            "rss": 537
+            "cpuMs": 5880,
+            "cpuShare": 0.5872249058155737,
+            "usPerReq": 1250,
+            "bytesPerReq": 3611.167346938775,
+            "instrPerReq": 3625475.419430272,
+            "rss": 532
           },
           "fulmine-tuned": {
-            "requests": 4710,
-            "rps": 470.62,
+            "requests": 5032,
+            "rps": 503.08,
             "bad": 0,
-            "bytes": 16934502.4,
+            "bytes": 18087936,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.495,
-              "p90": 1.27,
-              "p99": 37.44
+              "p50": 0.446,
+              "p90": 0.849,
+              "p99": 24.97
             },
-            "cpuMs": 2890,
-            "cpuShare": 0.288558149690514,
-            "usPerReq": 613.5881104033971,
-            "bytesPerReq": 3595.435753715499,
-            "instrPerReq": 2178249.570700637,
-            "rss": 508
+            "cpuMs": 2610,
+            "cpuShare": 0.26077900924377995,
+            "usPerReq": 518.6804451510334,
+            "bytesPerReq": 3594.5818759936406,
+            "instrPerReq": 2004740.7263513512,
+            "rss": 519
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 4735,
-            "rps": 473.08,
+            "requests": 5077,
+            "rps": 507.35,
             "bad": 0,
-            "bytes": 17028874.24,
+            "bytes": 18255708.16,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.49,
-              "p90": 1.13,
-              "p99": 36.88
+              "p50": 0.443,
+              "p90": 0.87,
+              "p99": 26.84
             },
-            "cpuMs": 2850,
-            "cpuShare": 0.2845462802855988,
-            "usPerReq": 601.9007391763464,
-            "bytesPerReq": 3596.3831552270326,
-            "instrPerReq": 2173553.3558606124,
-            "rss": 508
+            "cpuMs": 2740,
+            "cpuShare": 0.27364720616813415,
+            "usPerReq": 539.6887925940516,
+            "bytesPerReq": 3595.766822926925,
+            "instrPerReq": 2140394.5410675597,
+            "rss": 519
           },
           "express": {
-            "requests": 4551,
-            "rps": 454.83,
+            "requests": 4678,
+            "rps": 467.4,
             "bad": 0,
-            "bytes": 16441671.68,
+            "bytes": 16892559.36,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.86,
-              "p90": 15.51,
-              "p99": 98.77
+              "p50": 1.7,
+              "p90": 38.65,
+              "p99": 93.07
             },
-            "cpuMs": 6220,
-            "cpuShare": 0.6211516014516891,
-            "usPerReq": 1366.7325862447813,
-            "bytesPerReq": 3612.760202153373,
-            "instrPerReq": 3659689.207207207,
-            "rss": 537
+            "cpuMs": 5950,
+            "cpuShare": 0.5940912284503456,
+            "usPerReq": 1271.911073108166,
+            "bytesPerReq": 3611.0644206926036,
+            "instrPerReq": 3796815.788798632,
+            "rss": 535
           }
         },
         {
           "express": {
-            "requests": 4467,
-            "rps": 446.38,
+            "requests": 4708,
+            "rps": 470.53,
             "bad": 0,
-            "bytes": 16137584.64,
+            "bytes": 17007902.72,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.89,
-              "p90": 18.13,
-              "p99": 97.43
+              "p50": 1.71,
+              "p90": 12.78,
+              "p99": 96.89
             },
-            "cpuMs": 6150,
-            "cpuShare": 0.614093256549026,
-            "usPerReq": 1376.762928139691,
-            "bytesPerReq": 3612.6224848891875,
-            "instrPerReq": 3690637.7206178643,
-            "rss": 537
+            "cpuMs": 5970,
+            "cpuShare": 0.5962569174997203,
+            "usPerReq": 1268.0543755310111,
+            "bytesPerReq": 3612.5536788445197,
+            "instrPerReq": 3788781.3734069667,
+            "rss": 535
           },
           "fulmine-tuned": {
-            "requests": 4772,
-            "rps": 476.79,
+            "requests": 5032,
+            "rps": 502.81,
             "bad": 0,
-            "bytes": 17165189.12,
+            "bytes": 18087936,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.489,
-              "p90": 0.93,
-              "p99": 26.39
+              "p50": 0.446,
+              "p90": 0.9,
+              "p99": 30.1
             },
-            "cpuMs": 2710,
-            "cpuShare": 0.27058376475578994,
-            "usPerReq": 567.8960603520536,
-            "bytesPerReq": 3597.0639396479464,
-            "instrPerReq": 1998138.5020955575,
-            "rss": 508
+            "cpuMs": 2740,
+            "cpuShare": 0.27361484507831185,
+            "usPerReq": 544.5151033386328,
+            "bytesPerReq": 3594.5818759936406,
+            "instrPerReq": 2153091.565580286,
+            "rss": 519
           }
         }
       ],
-      "rate": 480,
+      "rate": 510,
       "summary": {
         "rps": {
-          "express": 957.81,
-          "fulmine-tuned": 2085.15,
-          "ratio": 2.165894548778461
+          "express": 1021.16,
+          "fulmine-tuned": 2249.05,
+          "ratio": 2.2555509769911164
         },
         "usPerReq": {
-          "express": 1042.2535211267605,
-          "fulmine-tuned": 477.94822627037394,
-          "ratio": 0.46077270943042753
+          "express": 977.6864357017029,
+          "fulmine-tuned": 444,
+          "ratio": 0.4431177428331088
         },
         "instrPerReq": {
-          "express": 2856893.7724275095,
-          "fulmine-tuned": 1680131.6227708533
+          "express": 2914011.352295409,
+          "fulmine-tuned": 1722116.6543111112
         },
         "bytesPerReq": {
-          "express": 3613.4027417840375,
-          "fulmine-tuned": 3596.0702059623095
+          "express": 3612.24067332159,
+          "fulmine-tuned": 3594.984561777778
         },
         "fixed": {
-          "rate": 480,
+          "rate": 510,
           "cpuShare": {
-            "express": 0.6171485619717213,
-            "fulmine-tuned": 0.288558149690514,
-            "ratio": 0.4653459749069961
+            "express": 0.5940912284503456,
+            "fulmine-tuned": 0.27364720616813415,
+            "ratio": 0.4606147895533282
           },
           "usPerReq": {
-            "express": 1376.762928139691,
-            "fulmine-tuned": 605.6191467221644
+            "express": 1268.8758389261745,
+            "fulmine-tuned": 544.5151033386328
           },
           "p50": {
-            "express": 1.89,
-            "fulmine-tuned": 0.492
+            "express": 1.71,
+            "fulmine-tuned": 0.446
           },
           "p99": {
-            "express": 98.77,
-            "fulmine-tuned": 37.02
+            "express": 91.92,
+            "fulmine-tuned": 27.42
           }
         },
         "bad": 0
@@ -929,18 +929,18 @@
     {
       "name": "bundle",
       "what": "GET of the main bundle, 0.9 MB served from its .gz twin: a first visit, a new release",
-      "date": "2026-10-28T19:20:09.544Z",
+      "date": "2026-12-18T07:58:52.597Z",
       "check": {
         "seen": {
           "express": {
             "status": 200,
-            "bytes": 239022,
+            "bytes": 239025,
             "type": "application/javascript; charset=UTF-8",
             "encoding": "gzip"
           },
           "fulmine-tuned": {
             "status": 200,
-            "bytes": 185904,
+            "bytes": 185994,
             "type": "text/javascript; charset=utf-8",
             "encoding": "br"
           }
@@ -950,425 +950,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 6582,
-            "rps": 658,
+            "requests": 7253,
+            "rps": 725,
             "bad": 0,
-            "bytes": 1578400481.28,
+            "bytes": 1739461754.88,
             "socketErrors": 0,
             "latency": {
-              "p50": 51.81,
-              "p90": 160.94,
-              "p99": 211.13
+              "p50": 47.4,
+              "p90": 141.09,
+              "p99": 191.72
             },
             "cpuMs": 9990,
-            "cpuShare": 0.997807655373783,
-            "usPerReq": 1517.7757520510484,
-            "bytesPerReq": 239805.60335460346,
-            "instrPerReq": 3420019.412640535,
-            "rss": 534
-          },
-          "fulmine-tuned": {
-            "requests": 72589,
-            "rps": 7255.59,
-            "bad": 0,
-            "bytes": 13550621818.88,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 6.76,
-              "p90": 7.03,
-              "p99": 13.19
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9978277550466355,
-            "usPerReq": 137.62415793026491,
-            "bytesPerReq": 186675.96769317664,
-            "instrPerReq": 258268.72650126053,
-            "rss": 517
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 71846,
-            "rps": 7181.43,
-            "bad": 0,
-            "bytes": 13411035381.76,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 6.86,
-              "p90": 7.11,
-              "p99": 13.09
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9978772202842316,
-            "usPerReq": 139.04740695376222,
-            "bytesPerReq": 186663.63307296162,
-            "instrPerReq": 258311.2570776383,
-            "rss": 517
-          },
-          "express": {
-            "requests": 6605,
-            "rps": 660.22,
-            "bad": 0,
-            "bytes": 1589137899.52,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 51.14,
-              "p90": 155.98,
-              "p99": 211.84
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9966430980290496,
-            "usPerReq": 1510.9765329295988,
-            "bytesPerReq": 240596.19977592732,
-            "instrPerReq": 3475132.1330809994,
-            "rss": 554
-          }
-        },
-        {
-          "express": {
-            "requests": 6754,
-            "rps": 675.32,
-            "bad": 0,
-            "bytes": 1621350154.24,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 50.05,
-              "p90": 153.69,
-              "p99": 206.45
-            },
-            "cpuMs": 10000,
-            "cpuShare": 0.9989077961136503,
-            "usPerReq": 1480.6040864672786,
-            "bytesPerReq": 240057.76639620966,
-            "instrPerReq": 3373459.623482381,
+            "cpuShare": 0.9977129646426743,
+            "usPerReq": 1377.3610919619468,
+            "bytesPerReq": 239826.5207334896,
+            "instrPerReq": 3460615.535088929,
             "rss": 555
           },
           "fulmine-tuned": {
-            "requests": 72637,
-            "rps": 7260.64,
+            "requests": 82626,
+            "rps": 8259.64,
             "bad": 0,
-            "bytes": 13561359237.12,
+            "bytes": 15429670010.88,
             "socketErrors": 0,
             "latency": {
-              "p50": 6.76,
-              "p90": 7,
-              "p99": 13.36
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9969429085349631,
-            "usPerReq": 137.39554221677656,
-            "bytesPerReq": 186700.4314209012,
-            "instrPerReq": 256523.08897669232,
-            "rss": 517
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 73023,
-            "rps": 7299.16,
-            "bad": 0,
-            "bytes": 13636521164.8,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 6.7,
-              "p90": 6.95,
-              "p99": 13.27
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9968960876158248,
-            "usPerReq": 136.6692685866097,
-            "bytesPerReq": 186742.82301192774,
-            "instrPerReq": 256766.41310272107,
-            "rss": 517
-          },
-          "express": {
-            "requests": 6901,
-            "rps": 689.76,
-            "bad": 0,
-            "bytes": 1653562408.96,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 49.67,
-              "p90": 149.65,
-              "p99": 207.15
+              "p50": 5.92,
+              "p90": 6.19,
+              "p99": 11.77
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9976259140612812,
-            "usPerReq": 1447.616287494566,
-            "bytesPerReq": 239611.99955948413,
-            "instrPerReq": 3239729.977539487,
-            "rss": 540
+            "cpuShare": 0.9980167814122152,
+            "usPerReq": 120.90625226926149,
+            "bytesPerReq": 186741.09857526686,
+            "instrPerReq": 264731.89101493475,
+            "rss": 526
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 82610,
+            "rps": 8256.98,
+            "bad": 0,
+            "bytes": 15429670010.88,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 5.93,
+              "p90": 6.19,
+              "p99": 11.8
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9988789785993362,
+            "usPerReq": 121.05072025178549,
+            "bytesPerReq": 186777.26680643987,
+            "instrPerReq": 263660.93676310376,
+            "rss": 526
+          },
+          "express": {
+            "requests": 8264,
+            "rps": 826.18,
+            "bad": 0,
+            "bytes": 1986422374.4,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 45.48,
+              "p90": 123.51,
+              "p99": 188.93
+            },
+            "cpuMs": 9980,
+            "cpuShare": 0.9969222003925626,
+            "usPerReq": 1207.6476282671829,
+            "bytesPerReq": 240370.56805421103,
+            "instrPerReq": 2525060.4819699903,
+            "rss": 558
           }
         },
         {
           "express": {
-            "requests": 6781,
-            "rps": 677.59,
+            "requests": 7410,
+            "rps": 740.84,
             "bad": 0,
-            "bytes": 1632087572.48,
+            "bytes": 1782411427.84,
             "socketErrors": 0,
             "latency": {
-              "p50": 49.58,
-              "p90": 152.68,
-              "p99": 207.26
+              "p50": 46.28,
+              "p90": 140.16,
+              "p99": 191.01
             },
-            "cpuMs": 10010,
-            "cpuShare": 0.9992989208278598,
-            "usPerReq": 1476.1834537678808,
-            "bytesPerReq": 240685.38157793836,
-            "instrPerReq": 3378128.052647102,
-            "rss": 554
+            "cpuMs": 9990,
+            "cpuShare": 0.9979835787744111,
+            "usPerReq": 1348.1781376518218,
+            "bytesPerReq": 240541.35328475034,
+            "instrPerReq": 3324000.338596491,
+            "rss": 562
           },
           "fulmine-tuned": {
-            "requests": 71886,
-            "rps": 7184.96,
+            "requests": 81805,
+            "rps": 8169.56,
             "bad": 0,
-            "bytes": 13421772800,
+            "bytes": 15279346155.52,
             "socketErrors": 0,
             "latency": {
-              "p50": 6.87,
-              "p90": 7.1,
-              "p99": 9.26
+              "p50": 5.99,
+              "p90": 6.27,
+              "p99": 11.9
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9970479562799769,
+            "usPerReq": 122.11967483650143,
+            "bytesPerReq": 186777.6560787238,
+            "instrPerReq": 263507.4240816576,
+            "rss": 526
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 81746,
+            "rps": 8171.61,
+            "bad": 0,
+            "bytes": 15268608737.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 5.98,
+              "p90": 6.26,
+              "p99": 11.9
             },
             "cpuMs": 9970,
-            "cpuShare": 0.9958251548591359,
-            "usPerReq": 138.69181760008902,
-            "bytesPerReq": 186709.13390646302,
-            "instrPerReq": 256947.94559441338,
-            "rss": 517
+            "cpuShare": 0.9960352203648506,
+            "usPerReq": 121.96315416044821,
+            "bytesPerReq": 186781.11145842,
+            "instrPerReq": 263792.9253786118,
+            "rss": 526
+          },
+          "express": {
+            "requests": 7425,
+            "rps": 742.28,
+            "bad": 0,
+            "bytes": 1782411427.84,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 45.85,
+              "p90": 137.97,
+              "p99": 190.33
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9978971098442706,
+            "usPerReq": 1345.4545454545455,
+            "bytesPerReq": 240055.41115690235,
+            "instrPerReq": 3285300.025589226,
+            "rss": 562
+          }
+        },
+        {
+          "express": {
+            "requests": 7484,
+            "rps": 748.06,
+            "bad": 0,
+            "bytes": 1793148846.08,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 45.88,
+              "p90": 144.57,
+              "p99": 187.9
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9977559299593423,
+            "usPerReq": 1334.8476750400855,
+            "bytesPerReq": 239597.65447354355,
+            "instrPerReq": 3251491.6953500803,
+            "rss": 559
+          },
+          "fulmine-tuned": {
+            "requests": 82076,
+            "rps": 8203.96,
+            "bad": 0,
+            "bytes": 15333033246.72,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 5.96,
+              "p90": 6.22,
+              "p99": 11.84
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.997897375988725,
+            "usPerReq": 121.7164579170525,
+            "bytesPerReq": 186815.06465617233,
+            "instrPerReq": 263869.7648155368,
+            "rss": 526
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 3043,
-            "rps": 304.03,
+            "requests": 3322,
+            "rps": 331.99,
             "bad": 0,
-            "bytes": 729913753.6,
+            "bytes": 796697559.04,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.6,
-              "p90": 74.12,
-              "p99": 114.5
+              "p50": 1.47,
+              "p90": 73.71,
+              "p99": 116.06
             },
-            "cpuMs": 5090,
-            "cpuShare": 0.5081718530137406,
-            "usPerReq": 1672.6914229378901,
-            "bytesPerReq": 239866.4980611239,
-            "instrPerReq": 3560944.800525797,
-            "rss": 551
+            "cpuMs": 5150,
+            "cpuShare": 0.514322044853613,
+            "usPerReq": 1550.2709211318484,
+            "bytesPerReq": 239824.67159542444,
+            "instrPerReq": 3816303.0021071644,
+            "rss": 556
           },
           "fulmine-tuned": {
-            "requests": 3550,
-            "rps": 354.73,
+            "requests": 3700,
+            "rps": 369.76,
             "bad": 0,
-            "bytes": 662773432.32,
+            "bytes": 691105955.84,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.292,
-              "p90": 0.421,
-              "p99": 0.579
+              "p50": 0.253,
+              "p90": 0.367,
+              "p99": 0.496
             },
-            "cpuMs": 890,
-            "cpuShare": 0.08887396204872437,
-            "usPerReq": 250.70422535211267,
-            "bytesPerReq": 186696.74149859155,
-            "instrPerReq": 262996.6526760563,
-            "rss": 517
+            "cpuMs": 800,
+            "cpuShare": 0.07990231148990429,
+            "usPerReq": 216.21621621621622,
+            "bytesPerReq": 186785.39347027027,
+            "instrPerReq": 270337.184054054,
+            "rss": 526
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 3407,
-            "rps": 340.48,
+            "requests": 3716,
+            "rps": 371.33,
             "bad": 0,
-            "bytes": 636076687.36,
+            "bytes": 694094397.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.292,
-              "p90": 0.43,
-              "p99": 2.37
+              "p50": 0.252,
+              "p90": 0.373,
+              "p99": 1.64
             },
-            "cpuMs": 870,
-            "cpuShare": 0.08688679660027637,
-            "usPerReq": 255.35661872615205,
-            "bytesPerReq": 186697.00245377165,
-            "instrPerReq": 267820.86909304373,
-            "rss": 517
+            "cpuMs": 820,
+            "cpuShare": 0.08189256228948165,
+            "usPerReq": 220.66738428417653,
+            "bytesPerReq": 186785.3599138859,
+            "instrPerReq": 274176.91065662005,
+            "rss": 526
           },
           "express": {
-            "requests": 3303,
-            "rps": 330.1,
+            "requests": 3570,
+            "rps": 356.79,
             "bad": 0,
-            "bytes": 792136253.44,
+            "bytes": 856172789.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.53,
-              "p90": 3.12,
-              "p99": 28.77
+              "p50": 1.32,
+              "p90": 2.68,
+              "p99": 31.47
             },
-            "cpuMs": 4030,
-            "cpuShare": 0.4024598775943873,
-            "usPerReq": 1220.1029367241902,
-            "bytesPerReq": 239823.26776869514,
-            "instrPerReq": 919352.5540417802,
-            "rss": 535
+            "cpuMs": 3860,
+            "cpuShare": 0.3855196504572342,
+            "usPerReq": 1081.232492997199,
+            "bytesPerReq": 239824.31085714285,
+            "instrPerReq": 894101.16302521,
+            "rss": 556
           }
         },
         {
           "express": {
-            "requests": 3380,
-            "rps": 337.76,
+            "requests": 3254,
+            "rps": 325.12,
             "bad": 0,
-            "bytes": 810601676.8,
+            "bytes": 780392202.24,
             "socketErrors": 0,
             "latency": {
-              "p50": 1.5,
-              "p90": 3.03,
-              "p99": 88.86
+              "p50": 1.7,
+              "p90": 84.31,
+              "p99": 101.9
             },
-            "cpuMs": 4150,
-            "cpuShare": 0.41439991730103565,
-            "usPerReq": 1227.810650887574,
-            "bytesPerReq": 239822.98130177514,
-            "instrPerReq": 1092436.5292899408,
-            "rss": 535
+            "cpuMs": 5610,
+            "cpuShare": 0.5601289160203674,
+            "usPerReq": 1724.0319606637984,
+            "bytesPerReq": 239825.50775660726,
+            "instrPerReq": 4907546.161339889,
+            "rss": 556
           },
           "fulmine-tuned": {
-            "requests": 3403,
-            "rps": 339.91,
+            "requests": 3682,
+            "rps": 367.97,
             "bad": 0,
-            "bytes": 635321712.64,
+            "bytes": 687750512.64,
             "socketErrors": 0,
             "latency": {
-              "p50": 0.294,
-              "p90": 0.426,
-              "p99": 0.562
-            },
-            "cpuMs": 870,
-            "cpuShare": 0.08684393406007584,
-            "usPerReq": 255.65677343520423,
-            "bytesPerReq": 186694.5967205407,
-            "instrPerReq": 269530.9253599765,
-            "rss": 517
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 3385,
-            "rps": 338.29,
-            "bad": 0,
-            "bytes": 631966269.44,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.295,
-              "p90": 0.424,
-              "p99": 0.586
-            },
-            "cpuMs": 870,
-            "cpuShare": 0.08688876083771543,
-            "usPerReq": 257.0162481536189,
-            "bytesPerReq": 186696.09141506648,
-            "instrPerReq": 264296.74652880355,
-            "rss": 517
-          },
-          "express": {
-            "requests": 3301,
-            "rps": 329.82,
-            "bad": 0,
-            "bytes": 791653908.48,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.51,
-              "p90": 2.99,
-              "p99": 26.99
-            },
-            "cpuMs": 4000,
-            "cpuShare": 0.39936207922237005,
-            "usPerReq": 1211.754013935171,
-            "bytesPerReq": 239822.45031202666,
-            "instrPerReq": 863141.52832475,
-            "rss": 535
-          }
-        },
-        {
-          "express": {
-            "requests": 3049,
-            "rps": 304.68,
-            "bad": 0,
-            "bytes": 731675361.28,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.9,
-              "p90": 89.81,
-              "p99": 105.99
-            },
-            "cpuMs": 5890,
-            "cpuShare": 0.5881265423365157,
-            "usPerReq": 1931.7809117743523,
-            "bytesPerReq": 239972.2404985241,
-            "instrPerReq": 4979933.434568711,
-            "rss": 536
-          },
-          "fulmine-tuned": {
-            "requests": 3387,
-            "rps": 338.4,
-            "bad": 0,
-            "bytes": 632343756.8,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 0.292,
-              "p90": 0.421,
+              "p50": 0.258,
+              "p90": 0.376,
               "p99": 0.5680000000000001
             },
-            "cpuMs": 860,
-            "cpuShare": 0.08586804932496697,
-            "usPerReq": 253.91201653380574,
-            "bytesPerReq": 186697.3005019191,
-            "instrPerReq": 263923.09152642457,
-            "rss": 517
+            "cpuMs": 830,
+            "cpuShare": 0.08289965053674252,
+            "usPerReq": 225.42096686583378,
+            "bytesPerReq": 186787.21147202607,
+            "instrPerReq": 275823.80635524174,
+            "rss": 526
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 3682,
+            "rps": 367.88,
+            "bad": 0,
+            "bytes": 687750512.64,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.252,
+              "p90": 0.367,
+              "p99": 0.49
+            },
+            "cpuMs": 800,
+            "cpuShare": 0.07987683445029484,
+            "usPerReq": 217.27322107550245,
+            "bytesPerReq": 186787.21147202607,
+            "instrPerReq": 271408.6102661597,
+            "rss": 526
+          },
+          "express": {
+            "requests": 3644,
+            "rps": 364.14,
+            "bad": 0,
+            "bytes": 873925181.44,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.38,
+              "p90": 2.99,
+              "p99": 89.96
+            },
+            "cpuMs": 4160,
+            "cpuShare": 0.41542655108793164,
+            "usPerReq": 1141.602634467618,
+            "bytesPerReq": 239825.79073545555,
+            "instrPerReq": 1330285.020032931,
+            "rss": 556
+          }
+        },
+        {
+          "express": {
+            "requests": 3267,
+            "rps": 326.44,
+            "bad": 0,
+            "bytes": 783569387.52,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.71,
+              "p90": 85.27,
+              "p99": 104.23
+            },
+            "cpuMs": 5760,
+            "cpuShare": 0.5751361310951743,
+            "usPerReq": 1763.0853994490358,
+            "bytesPerReq": 239843.70600550962,
+            "instrPerReq": 5151286.908784818,
+            "rss": 556
+          },
+          "fulmine-tuned": {
+            "requests": 3671,
+            "rps": 366.85,
+            "bad": 0,
+            "bytes": 685695303.68,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 0.251,
+              "p90": 0.368,
+              "p99": 0.536
+            },
+            "cpuMs": 800,
+            "cpuShare": 0.07989635395148903,
+            "usPerReq": 217.9242713157178,
+            "bytesPerReq": 186787.06174884227,
+            "instrPerReq": 271048.3168074094,
+            "rss": 526
           }
         }
       ],
-      "rate": 340,
+      "rate": 370,
       "summary": {
         "rps": {
-          "express": 675.32,
-          "fulmine-tuned": 7255.59,
-          "ratio": 10.751406740508203
+          "express": 742.28,
+          "fulmine-tuned": 8203.96,
+          "ratio": 11.008797219378133
         },
         "usPerReq": {
-          "express": 1480.6040864672786,
-          "fulmine-tuned": 137.62415793026491,
-          "ratio": 0.09279694921321088
+          "express": 1345.4545454545455,
+          "fulmine-tuned": 121.7164579170525,
+          "ratio": 0.09064829025438718
         },
         "instrPerReq": {
-          "express": 3378128.052647102,
-          "fulmine-tuned": 256947.94559441338
+          "express": 3285300.025589226,
+          "fulmine-tuned": 263792.9253786118
         },
         "bytesPerReq": {
-          "express": 240057.76639620966,
-          "fulmine-tuned": 186700.4314209012
+          "express": 240055.41115690235,
+          "fulmine-tuned": 186777.6560787238
         },
         "fixed": {
-          "rate": 340,
+          "rate": 370,
           "cpuShare": {
-            "express": 0.41439991730103565,
-            "fulmine-tuned": 0.08688679660027637,
-            "ratio": 0.2095655197657512
+            "express": 0.514322044853613,
+            "fulmine-tuned": 0.07990231148990429,
+            "ratio": 0.15535463099320618
           },
           "usPerReq": {
-            "express": 1227.810650887574,
-            "fulmine-tuned": 255.35661872615205
+            "express": 1550.2709211318484,
+            "fulmine-tuned": 217.9242713157178
           },
           "p50": {
-            "express": 1.53,
-            "fulmine-tuned": 0.292
+            "express": 1.47,
+            "fulmine-tuned": 0.252
           },
           "p99": {
-            "express": 88.86,
-            "fulmine-tuned": 0.579
+            "express": 101.9,
+            "fulmine-tuned": 0.536
           }
         },
         "bad": 0
@@ -1377,7 +1377,7 @@
     {
       "name": "config",
       "what": "GET /api/config, the first call of every page load",
-      "date": "2026-10-28T19:23:43.332Z",
+      "date": "2026-12-18T08:02:26.354Z",
       "check": {
         "seen": {
           "express": {
@@ -1398,425 +1398,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 3352,
-            "rps": 334.75,
+            "requests": 3899,
+            "rps": 389.63,
             "bad": 0,
-            "bytes": 4456448,
+            "bytes": 5179965.44,
             "socketErrors": 0,
             "latency": {
-              "p50": 142.18,
-              "p90": 175.12,
-              "p99": 316.7
+              "p50": 121.23,
+              "p90": 151.58,
+              "p99": 288.85
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9966377795994836,
-            "usPerReq": 2980.310262529833,
-            "bytesPerReq": 1329.4892601431982,
-            "instrPerReq": 6101416.838603819,
-            "rss": 575
+            "cpuMs": 10000,
+            "cpuShare": 0.998400329944305,
+            "usPerReq": 2564.7601949217747,
+            "bytesPerReq": 1328.5369171582458,
+            "instrPerReq": 6248009.921261862,
+            "rss": 607
           },
           "fulmine-tuned": {
-            "requests": 3949,
-            "rps": 394.47,
+            "requests": 4806,
+            "rps": 480.23,
             "bad": 0,
-            "bytes": 5169479.68,
+            "bytes": 6291456,
             "socketErrors": 0,
             "latency": {
-              "p50": 120.17,
-              "p90": 154.06,
-              "p99": 299.47
+              "p50": 98.09,
+              "p90": 127.48,
+              "p99": 261.89
             },
-            "cpuMs": 9910,
-            "cpuShare": 0.988987605449068,
-            "usPerReq": 2509.496074955685,
-            "bytesPerReq": 1309.060440617878,
-            "instrPerReq": 5984618.61104077,
-            "rss": 590
+            "cpuMs": 9990,
+            "cpuShare": 0.9974455707483353,
+            "usPerReq": 2078.6516853932585,
+            "bytesPerReq": 1309.083645443196,
+            "instrPerReq": 5860669.177278402,
+            "rss": 595
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 4292,
-            "rps": 429.02,
+            "requests": 5128,
+            "rps": 512.45,
+            "bad": 0,
+            "bytes": 6721372.16,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 93.78,
+              "p90": 112.18,
+              "p99": 246.7
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9985399605321872,
+            "usPerReq": 1950.0780031201248,
+            "bytesPerReq": 1310.72,
+            "instrPerReq": 5402294.404641186,
+            "rss": 596
+          },
+          "express": {
+            "requests": 4226,
+            "rps": 422.27,
+            "bad": 0,
+            "bytes": 5609881.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 112.06,
+              "p90": 125.75,
+              "p99": 276.29
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9972418736461492,
+            "usPerReq": 2363.9375295787977,
+            "bytesPerReq": 1327.468433506862,
+            "instrPerReq": 5467112.932796971,
+            "rss": 609
+          }
+        },
+        {
+          "express": {
+            "requests": 4234,
+            "rps": 423,
             "bad": 0,
             "bytes": 5620367.36,
             "socketErrors": 0,
             "latency": {
-              "p50": 111.17,
-              "p90": 134.12,
-              "p99": 284.4
+              "p50": 112.57,
+              "p90": 126.22,
+              "p99": 266.96
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9976479509829111,
-            "usPerReq": 2327.5862068965516,
-            "bytesPerReq": 1309.4984529356943,
-            "instrPerReq": 5425239.495573159,
+            "cpuShare": 0.9970885039638321,
+            "usPerReq": 2359.4709494567783,
+            "bytesPerReq": 1327.4367879074161,
+            "instrPerReq": 5527331.780113368,
+            "rss": 609
+          },
+          "fulmine-tuned": {
+            "requests": 5218,
+            "rps": 521.18,
+            "bad": 0,
+            "bytes": 6836715.52,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 92.03,
+              "p90": 108.95,
+              "p99": 256.97
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9979778713893543,
+            "usPerReq": 1916.4430816404754,
+            "bytesPerReq": 1310.2176159448063,
+            "instrPerReq": 5273365.323303948,
+            "rss": 596
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 5309,
+            "rps": 530.61,
+            "bad": 0,
+            "bytes": 6952058.88,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 90.17,
+              "p90": 107.81,
+              "p99": 241.96
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9986742767751745,
+            "usPerReq": 1883.5938971557732,
+            "bytesPerReq": 1309.48556790356,
+            "instrPerReq": 5150862.997739688,
             "rss": 597
           },
           "express": {
-            "requests": 3552,
-            "rps": 354.85,
+            "requests": 4256,
+            "rps": 425.19,
             "bad": 0,
-            "bytes": 4718592,
+            "bytes": 5651824.64,
             "socketErrors": 0,
             "latency": {
-              "p50": 133.61,
-              "p90": 151.1,
-              "p99": 323.07
+              "p50": 110.05,
+              "p90": 123.78,
+              "p99": 276.28
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.996989424865506,
-            "usPerReq": 2812.5,
-            "bytesPerReq": 1328.4324324324325,
-            "instrPerReq": 5645817.761261261,
-            "rss": 587
+            "cpuMs": 10010,
+            "cpuShare": 0.9990373883531801,
+            "usPerReq": 2351.9736842105262,
+            "bytesPerReq": 1327.9663157894736,
+            "instrPerReq": 5551580.822603383,
+            "rss": 609
           }
         },
         {
           "express": {
-            "requests": 3618,
-            "rps": 361.52,
+            "requests": 4343,
+            "rps": 434.02,
             "bad": 0,
-            "bytes": 4802478.08,
+            "bytes": 5767168,
             "socketErrors": 0,
             "latency": {
-              "p50": 131.29,
-              "p90": 148.08,
-              "p99": 299.83
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9972158294041177,
-            "usPerReq": 2761.194029850746,
-            "bytesPerReq": 1327.384765063571,
-            "instrPerReq": 5659316.153123273,
-            "rss": 587
-          },
-          "fulmine-tuned": {
-            "requests": 4292,
-            "rps": 428.96,
-            "bad": 0,
-            "bytes": 5620367.36,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 109.67,
-              "p90": 136.57,
-              "p99": 287.38
-            },
-            "cpuMs": 9800,
-            "cpuShare": 0.9785393273983648,
-            "usPerReq": 2283.31780055918,
-            "bytesPerReq": 1309.4984529356943,
-            "instrPerReq": 5468517.9109972045,
-            "rss": 600
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 4507,
-            "rps": 450.43,
-            "bad": 0,
-            "bytes": 5903482.88,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 105.59,
-              "p90": 126.98,
-              "p99": 285.96
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9974710803179822,
-            "usPerReq": 2216.552030175283,
-            "bytesPerReq": 1309.8475438207233,
-            "instrPerReq": 5222206.125138673,
-            "rss": 601
-          },
-          "express": {
-            "requests": 3622,
-            "rps": 361.87,
-            "bad": 0,
-            "bytes": 4812963.84,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 129.79,
-              "p90": 149.92,
-              "p99": 318.77
+              "p50": 109.35,
+              "p90": 122.29,
+              "p99": 266.86
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9981058554920915,
-            "usPerReq": 2760.9055770292657,
-            "bytesPerReq": 1328.813870789619,
-            "instrPerReq": 5511080.1228602985,
-            "rss": 592
-          }
-        },
-        {
-          "express": {
-            "requests": 3701,
-            "rps": 369.78,
-            "bad": 0,
-            "bytes": 4917821.44,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 127.34,
-              "p90": 141.99,
-              "p99": 309.14
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9971106917119301,
-            "usPerReq": 2699.270467441232,
-            "bytesPerReq": 1328.7817995136452,
-            "instrPerReq": 5447897.853553094,
-            "rss": 593
+            "cpuShare": 0.9985242058872456,
+            "usPerReq": 2302.555836979047,
+            "bytesPerReq": 1327.9226341238775,
+            "instrPerReq": 5385220.002763067,
+            "rss": 607
           },
           "fulmine-tuned": {
-            "requests": 4546,
-            "rps": 454.25,
+            "requests": 5286,
+            "rps": 528.25,
             "bad": 0,
-            "bytes": 5955911.68,
+            "bytes": 6920601.6,
             "socketErrors": 0,
             "latency": {
-              "p50": 104.85,
-              "p90": 125.36,
-              "p99": 272.93
+              "p50": 90.72,
+              "p90": 108.61,
+              "p99": 212.59
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9973176061805648,
-            "usPerReq": 2197.536295644523,
-            "bytesPerReq": 1310.1433523977123,
-            "instrPerReq": 5179213.554553454,
-            "rss": 601
+            "cpuMs": 9960,
+            "cpuShare": 0.9945429668058869,
+            "usPerReq": 1884.22247446084,
+            "bytesPerReq": 1309.232236095346,
+            "instrPerReq": 5150168.513620885,
+            "rss": 597
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 1725,
-            "rps": 172.37,
+            "requests": 1971,
+            "rps": 197,
             "bad": 0,
-            "bytes": 2296381.44,
+            "bytes": 2621440,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.73,
-              "p90": 10.2,
-              "p99": 93.46
+              "p50": 4.23,
+              "p90": 9.4,
+              "p99": 156.52
             },
-            "cpuMs": 5000,
-            "cpuShare": 0.4992121352709592,
-            "usPerReq": 2898.550724637681,
-            "bytesPerReq": 1331.2356173913042,
-            "instrPerReq": 5345385.5895652175,
-            "rss": 593
+            "cpuMs": 5090,
+            "cpuShare": 0.5083829839606915,
+            "usPerReq": 2582.445459157788,
+            "bytesPerReq": 1330.0050735667173,
+            "instrPerReq": 5724401.288178589,
+            "rss": 607
           },
           "fulmine-tuned": {
-            "requests": 1675,
-            "rps": 167.4,
+            "requests": 2098,
+            "rps": 209.7,
             "bad": 0,
-            "bytes": 2191523.84,
+            "bytes": 2747269.12,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.26,
-              "p90": 5.35,
-              "p99": 152.16
+              "p50": 3.07,
+              "p90": 5.51,
+              "p99": 92.98
             },
-            "cpuMs": 3780,
-            "cpuShare": 0.3774591169010168,
-            "usPerReq": 2256.716417910448,
-            "bytesPerReq": 1308.3724417910446,
-            "instrPerReq": 5227623.12,
-            "rss": 601
+            "cpuMs": 4100,
+            "cpuShare": 0.40950940204416597,
+            "usPerReq": 1954.2421353670163,
+            "bytesPerReq": 1309.4705052430886,
+            "instrPerReq": 5163199.444232603,
+            "rss": 597
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 1796,
-            "rps": 179.51,
+            "requests": 2087,
+            "rps": 208.54,
             "bad": 0,
-            "bytes": 2348810.24,
+            "bytes": 2736783.36,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.42,
-              "p90": 5.53,
-              "p99": 9.71
+              "p50": 3.06,
+              "p90": 5.22,
+              "p99": 10.48
             },
-            "cpuMs": 3880,
-            "cpuShare": 0.3875524224507256,
-            "usPerReq": 2160.356347438753,
-            "bytesPerReq": 1307.8008017817374,
-            "instrPerReq": 4719110.606347439,
-            "rss": 601
-          },
-          "express": {
-            "requests": 1736,
-            "rps": 173.5,
-            "bad": 0,
-            "bytes": 2306867.2,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.85,
-              "p90": 9.88,
-              "p99": 188.63
-            },
-            "cpuMs": 4970,
-            "cpuShare": 0.49631336718226593,
-            "usPerReq": 2862.9032258064517,
-            "bytesPerReq": 1328.8405529953918,
-            "instrPerReq": 5346328.185483871,
-            "rss": 593
-          }
-        },
-        {
-          "express": {
-            "requests": 1840,
-            "rps": 183.89,
-            "bad": 0,
-            "bytes": 2443182.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.93,
-              "p90": 10.9,
-              "p99": 59.98
-            },
-            "cpuMs": 5240,
-            "cpuShare": 0.5232598549004075,
-            "usPerReq": 2847.8260869565215,
-            "bytesPerReq": 1327.816347826087,
-            "instrPerReq": 5274668.348913044,
-            "rss": 596
-          },
-          "fulmine-tuned": {
-            "requests": 1780,
-            "rps": 177.81,
-            "bad": 0,
-            "bytes": 2327838.72,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 3.48,
-              "p90": 6.43,
-              "p99": 132.25
-            },
-            "cpuMs": 4220,
-            "cpuShare": 0.42121421607653253,
-            "usPerReq": 2370.7865168539324,
-            "bytesPerReq": 1307.774561797753,
-            "instrPerReq": 5669653.776404494,
-            "rss": 601
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 1785,
-            "rps": 178.34,
-            "bad": 0,
-            "bytes": 2338324.48,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 3.45,
-              "p90": 5.77,
-              "p99": 64.08
-            },
-            "cpuMs": 4030,
-            "cpuShare": 0.40231509238990454,
-            "usPerReq": 2257.703081232493,
-            "bytesPerReq": 1309.9857030812325,
-            "instrPerReq": 5178961.302521008,
-            "rss": 601
-          },
-          "express": {
-            "requests": 1762,
-            "rps": 176.06,
-            "bad": 0,
-            "bytes": 2338324.48,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.57,
-              "p90": 9.18,
-              "p99": 158.15
-            },
-            "cpuMs": 5030,
-            "cpuShare": 0.5021759086944017,
-            "usPerReq": 2854.710556186152,
-            "bytesPerReq": 1327.0854029511918,
-            "instrPerReq": 5325293.937570943,
-            "rss": 596
-          }
-        },
-        {
-          "express": {
-            "requests": 1783,
-            "rps": 178.16,
-            "bad": 0,
-            "bytes": 2369781.76,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.91,
-              "p90": 9.66,
-              "p99": 155.72
-            },
-            "cpuMs": 5080,
-            "cpuShare": 0.5071755343862342,
-            "usPerReq": 2849.13067863152,
-            "bytesPerReq": 1329.0980145821648,
-            "instrPerReq": 5288950.227706113,
+            "cpuMs": 3900,
+            "cpuShare": 0.3894638410979774,
+            "usPerReq": 1868.711068519406,
+            "bytesPerReq": 1311.3480402491614,
+            "instrPerReq": 4720160.609966459,
             "rss": 597
           },
-          "fulmine-tuned": {
-            "requests": 1689,
-            "rps": 168.79,
+          "express": {
+            "requests": 1982,
+            "rps": 198.07,
             "bad": 0,
-            "bytes": 2212495.36,
+            "bytes": 2631925.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.43,
-              "p90": 6.02,
-              "p99": 141.29
+              "p50": 4.07,
+              "p90": 8.39,
+              "p99": 77.91
             },
-            "cpuMs": 4010,
-            "cpuShare": 0.40042152659692315,
-            "usPerReq": 2374.185908821788,
-            "bytesPerReq": 1309.9439668442865,
-            "instrPerReq": 5710892.995263469,
-            "rss": 601
+            "cpuMs": 4930,
+            "cpuShare": 0.4923171230174326,
+            "usPerReq": 2487.3864783047425,
+            "bytesPerReq": 1327.914106962664,
+            "instrPerReq": 5274903.612008072,
+            "rss": 608
+          }
+        },
+        {
+          "express": {
+            "requests": 2077,
+            "rps": 207.63,
+            "bad": 0,
+            "bytes": 2757754.88,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.28,
+              "p90": 9.24,
+              "p99": 109.16
+            },
+            "cpuMs": 5130,
+            "cpuShare": 0.5124712454931541,
+            "usPerReq": 2469.908521906596,
+            "bytesPerReq": 1327.7587289359653,
+            "instrPerReq": 5213380.040442946,
+            "rss": 608
+          },
+          "fulmine-tuned": {
+            "requests": 2041,
+            "rps": 204.02,
+            "bad": 0,
+            "bytes": 2673868.8,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.09,
+              "p90": 5.57,
+              "p99": 118.38
+            },
+            "cpuMs": 4140,
+            "cpuShare": 0.4135378618866146,
+            "usPerReq": 2028.4174424301814,
+            "bytesPerReq": 1310.0778049975502,
+            "instrPerReq": 5555526.049975502,
+            "rss": 597
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 2130,
+            "rps": 212.85,
+            "bad": 0,
+            "bytes": 2789212.16,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.02,
+              "p90": 5.34,
+              "p99": 129.85
+            },
+            "cpuMs": 4280,
+            "cpuShare": 0.42739370232837104,
+            "usPerReq": 2009.3896713615025,
+            "bytesPerReq": 1309.4892769953053,
+            "instrPerReq": 5517120.275117371,
+            "rss": 597
+          },
+          "express": {
+            "requests": 2083,
+            "rps": 208.12,
+            "bad": 0,
+            "bytes": 2768240.64,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.17,
+              "p90": 8.19,
+              "p99": 40.05
+            },
+            "cpuMs": 5170,
+            "cpuShare": 0.5161897344960478,
+            "usPerReq": 2481.9971195391263,
+            "bytesPerReq": 1328.9681421027365,
+            "instrPerReq": 5274146.956793087,
+            "rss": 608
+          }
+        },
+        {
+          "express": {
+            "requests": 2055,
+            "rps": 205.39,
+            "bad": 0,
+            "bytes": 2726297.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.09,
+              "p90": 8.54,
+              "p99": 128.74
+            },
+            "cpuMs": 5080,
+            "cpuShare": 0.5073467350168499,
+            "usPerReq": 2472.0194647201947,
+            "bytesPerReq": 1326.665498783455,
+            "instrPerReq": 5225689.398540146,
+            "rss": 608
+          },
+          "fulmine-tuned": {
+            "requests": 2029,
+            "rps": 202.73,
+            "bad": 0,
+            "bytes": 2652897.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.1,
+              "p90": 5.76,
+              "p99": 120.19
+            },
+            "cpuMs": 4100,
+            "cpuShare": 0.409355336777083,
+            "usPerReq": 2020.6998521439132,
+            "bytesPerReq": 1307.4900344997534,
+            "instrPerReq": 5586113.72104485,
+            "rss": 597
           }
         }
       ],
-      "rate": 180,
+      "rate": 210,
       "summary": {
         "rps": {
-          "express": 361.52,
-          "fulmine-tuned": 429.02,
-          "ratio": 1.2090178948851626
+          "express": 423,
+          "fulmine-tuned": 521.18,
+          "ratio": 1.2321040189125294
         },
         "usPerReq": {
-          "express": 2761.194029850746,
-          "fulmine-tuned": 2283.31780055918,
-          "ratio": 0.8269313115538652
+          "express": 2359.4709494567783,
+          "fulmine-tuned": 1916.4430816404754,
+          "ratio": 0.8122342350015789
         },
         "instrPerReq": {
-          "express": 5645817.761261261,
-          "fulmine-tuned": 5425239.495573159
+          "express": 5527331.780113368,
+          "fulmine-tuned": 5273365.323303948
         },
         "bytesPerReq": {
-          "express": 1328.7817995136452,
-          "fulmine-tuned": 1309.4984529356943
+          "express": 1327.9226341238775,
+          "fulmine-tuned": 1309.48556790356
         },
         "fixed": {
-          "rate": 180,
+          "rate": 210,
           "cpuShare": {
-            "express": 0.5021759086944017,
-            "fulmine-tuned": 0.40042152659692315,
-            "ratio": 0.7895127021091407
+            "express": 0.5083829839606915,
+            "fulmine-tuned": 0.40950940204416597,
+            "ratio": 0.8068551712735228
           },
           "usPerReq": {
-            "express": 2854.710556186152,
-            "fulmine-tuned": 2257.703081232493
+            "express": 2481.9971195391263,
+            "fulmine-tuned": 2009.3896713615025
           },
           "p50": {
-            "express": 4.85,
-            "fulmine-tuned": 3.43
+            "express": 4.17,
+            "fulmine-tuned": 3.07
           },
           "p99": {
-            "express": 155.72,
-            "fulmine-tuned": 132.25
+            "express": 109.16,
+            "fulmine-tuned": 118.38
           }
         },
         "bad": 0
@@ -1825,7 +1825,7 @@
     {
       "name": "user",
       "what": "GET /api/user, the signed in user",
-      "date": "2026-10-28T19:27:17.151Z",
+      "date": "2026-12-18T08:06:00.126Z",
       "check": {
         "seen": {
           "express": {
@@ -1844,425 +1844,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 6988,
-            "rps": 698.1,
+            "requests": 7854,
+            "rps": 784.62,
             "bad": 0,
-            "bytes": 7906263.04,
+            "bytes": 8891924.48,
             "socketErrors": 0,
             "latency": {
-              "p50": 69.34,
-              "p90": 79.73,
-              "p99": 88.8
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9970314432715388,
-            "usPerReq": 1429.593589009731,
-            "bytesPerReq": 1131.4057012020608,
-            "instrPerReq": 3164889.498425873,
-            "rss": 672
-          },
-          "fulmine-tuned": {
-            "requests": 8891,
-            "rps": 888.04,
-            "bad": 0,
-            "bytes": 10076815.36,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 54.67,
-              "p90": 63.8,
-              "p99": 133.31
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9968805310070772,
-            "usPerReq": 1123.6081430660217,
-            "bytesPerReq": 1133.3725520188955,
-            "instrPerReq": 3249532.684399955,
-            "rss": 601
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 9191,
-            "rps": 918.51,
-            "bad": 0,
-            "bytes": 10412359.68,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 53.8,
-              "p90": 61.96,
-              "p99": 81.21
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9966123846852005,
-            "usPerReq": 1085.8448482210858,
-            "bytesPerReq": 1132.8864846045044,
-            "instrPerReq": 3134505.3310847566,
-            "rss": 606
-          },
-          "express": {
-            "requests": 6792,
-            "rps": 678.44,
-            "bad": 0,
-            "bytes": 7686062.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 69.09,
-              "p90": 83.52,
-              "p99": 230.24
+              "p50": 60.84,
+              "p90": 69.72,
+              "p99": 157.33
             },
             "cpuMs": 10010,
-            "cpuShare": 0.9987333353453365,
-            "usPerReq": 1473.7926972909306,
-            "bytesPerReq": 1131.634581861013,
-            "instrPerReq": 3238228.3065371024,
-            "rss": 677
-          }
-        },
-        {
-          "express": {
-            "requests": 7210,
-            "rps": 720.51,
+            "cpuShare": 0.9990635933635693,
+            "usPerReq": 1274.5098039215686,
+            "bytesPerReq": 1132.1523402088108,
+            "instrPerReq": 3305354.0747389863,
+            "rss": 661
+          },
+          "fulmine-tuned": {
+            "requests": 10194,
+            "rps": 1018.83,
             "bad": 0,
-            "bytes": 8157921.28,
+            "bytes": 11544821.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 68.59,
-              "p90": 73.52,
-              "p99": 85.65
+              "p50": 47.75,
+              "p90": 55.78,
+              "p99": 104.47
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9983218843059221,
-            "usPerReq": 1386.9625520110958,
-            "bytesPerReq": 1131.4731317614426,
-            "instrPerReq": 3030349.2421636614,
-            "rss": 677
-          },
-          "fulmine-tuned": {
-            "requests": 8996,
-            "rps": 898.88,
-            "bad": 0,
-            "bytes": 10192158.72,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 54.06,
-              "p90": 63.25,
-              "p99": 127.63
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9972919090264876,
-            "usPerReq": 1110.4935526900845,
-            "bytesPerReq": 1132.9656202756782,
-            "instrPerReq": 3229608.153623833,
-            "rss": 608
+            "cpuShare": 0.9986759531243957,
+            "usPerReq": 980.9691975671964,
+            "bytesPerReq": 1132.5114537963507,
+            "instrPerReq": 3249829.873847361,
+            "rss": 597
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 9007,
-            "rps": 899.84,
+            "requests": 10272,
+            "rps": 1026.66,
             "bad": 0,
-            "bytes": 10202644.48,
+            "bytes": 11639193.6,
             "socketErrors": 0,
             "latency": {
-              "p50": 53.89,
-              "p90": 62.98,
-              "p99": 128.25
+              "p50": 47.58,
+              "p90": 55.18,
+              "p99": 106.35
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9970903659503316,
-            "usPerReq": 1109.1373376262907,
-            "bytesPerReq": 1132.7461396691463,
-            "instrPerReq": 3234610.104363273,
-            "rss": 608
+            "cpuShare": 0.997663995719255,
+            "usPerReq": 972.5467289719626,
+            "bytesPerReq": 1133.0990654205607,
+            "instrPerReq": 3233829.5642523365,
+            "rss": 597
           },
           "express": {
-            "requests": 7008,
-            "rps": 700.48,
+            "requests": 8061,
+            "rps": 805.64,
             "bad": 0,
-            "bytes": 7937720.32,
+            "bytes": 9122611.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 69,
-              "p90": 75.27,
-              "p99": 221.8
+              "p50": 60.23,
+              "p90": 65.28,
+              "p99": 164.92
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9973972835020247,
-            "usPerReq": 1425.513698630137,
-            "bytesPerReq": 1132.6655707762557,
-            "instrPerReq": 3167864.2064783103,
-            "rss": 677
+            "cpuMs": 10000,
+            "cpuShare": 0.9983974838798731,
+            "usPerReq": 1240.5408758218584,
+            "bytesPerReq": 1131.6972087830293,
+            "instrPerReq": 3147589.150973825,
+            "rss": 661
           }
         },
         {
           "express": {
-            "requests": 7157,
-            "rps": 715.02,
+            "requests": 8074,
+            "rps": 807.04,
             "bad": 0,
-            "bytes": 8105492.48,
+            "bytes": 9143582.72,
             "socketErrors": 0,
             "latency": {
-              "p50": 68.65,
-              "p90": 74.04,
-              "p99": 88.39
+              "p50": 59.94,
+              "p90": 64.9,
+              "p99": 151.82
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9970302134700473,
-            "usPerReq": 1395.8362442364119,
-            "bytesPerReq": 1132.5265446416097,
-            "instrPerReq": 3033827.6248428114,
-            "rss": 677
+            "cpuMs": 10000,
+            "cpuShare": 0.9986909371916446,
+            "usPerReq": 1238.543472875898,
+            "bytesPerReq": 1132.472469655685,
+            "instrPerReq": 3167756.056725291,
+            "rss": 661
           },
           "fulmine-tuned": {
-            "requests": 8924,
-            "rps": 892.09,
+            "requests": 10229,
+            "rps": 1022.47,
             "bad": 0,
-            "bytes": 10108272.64,
+            "bytes": 11586764.8,
             "socketErrors": 0,
             "latency": {
-              "p50": 54.52,
-              "p90": 63.73,
-              "p99": 127.82
+              "p50": 47.59,
+              "p90": 55.61,
+              "p99": 106.74
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9977699071525673,
-            "usPerReq": 1119.4531600179291,
-            "bytesPerReq": 1132.7064813984762,
-            "instrPerReq": 3234434.460443747,
-            "rss": 608
+            "cpuShare": 0.9977987489885067,
+            "usPerReq": 976.6350571903412,
+            "bytesPerReq": 1132.7368071170204,
+            "instrPerReq": 3236513.984260436,
+            "rss": 597
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 10204,
+            "rps": 1019.51,
+            "bad": 0,
+            "bytes": 11565793.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 47.82,
+              "p90": 55.86,
+              "p99": 108.25
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9983263587708241,
+            "usPerReq": 980.0078400627204,
+            "bytesPerReq": 1133.4568090944726,
+            "instrPerReq": 3225926.5427283417,
+            "rss": 597
+          },
+          "express": {
+            "requests": 7972,
+            "rps": 796.73,
+            "bad": 0,
+            "bytes": 9028239.36,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 60.97,
+              "p90": 66.07,
+              "p99": 172.03
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9983983841882282,
+            "usPerReq": 1254.3903662819869,
+            "bytesPerReq": 1132.4936477671852,
+            "instrPerReq": 3165986.0050175614,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 7834,
+            "rps": 782.9,
+            "bad": 0,
+            "bytes": 8870952.96,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 61.8,
+              "p90": 67.61,
+              "p99": 146.3
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.997575503181817,
+            "usPerReq": 1275.2106203727342,
+            "bytesPerReq": 1132.3657084503448,
+            "instrPerReq": 3185378.8299719174,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 9941,
+            "rps": 993.56,
+            "bad": 0,
+            "bytes": 11261706.24,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 49.04,
+              "p90": 57.43,
+              "p99": 109.76
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9976051148094234,
+            "usPerReq": 1004.9290815813298,
+            "bytesPerReq": 1132.8544653455388,
+            "instrPerReq": 3232705.0744391913,
+            "rss": 597
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 3398,
-            "rps": 339.57,
+            "requests": 3959,
+            "rps": 395.44,
             "bad": 0,
-            "bytes": 3848273.92,
+            "bytes": 4477419.52,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.13,
-              "p90": 4.28,
-              "p99": 41.41
+              "p50": 2.04,
+              "p90": 4.16,
+              "p99": 51.69
             },
-            "cpuMs": 5160,
-            "cpuShare": 0.51524321715166,
-            "usPerReq": 1518.54031783402,
-            "bytesPerReq": 1132.5114537963507,
-            "instrPerReq": 3241767.5114773395,
-            "rss": 677
+            "cpuMs": 5470,
+            "cpuShare": 0.5459707050157697,
+            "usPerReq": 1381.6620358676435,
+            "bytesPerReq": 1130.9470876483958,
+            "instrPerReq": 3199963.287951503,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 3496,
-            "rps": 349.29,
+            "requests": 3919,
+            "rps": 391.64,
             "bad": 0,
-            "bytes": 3963617.28,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.48,
-              "p90": 2.95,
-              "p99": 55.15
-            },
-            "cpuMs": 4100,
-            "cpuShare": 0.4093293777926692,
-            "usPerReq": 1172.7688787185355,
-            "bytesPerReq": 1133.7578032036613,
-            "instrPerReq": 3350110.2162471395,
-            "rss": 608
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 3527,
-            "rps": 352.48,
-            "bad": 0,
-            "bytes": 3995074.56,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.41,
-              "p90": 2.75,
-              "p99": 4.34
-            },
-            "cpuMs": 3920,
-            "cpuShare": 0.3915027532144458,
-            "usPerReq": 1111.4261411964842,
-            "bytesPerReq": 1132.711811738021,
-            "instrPerReq": 3073626.19591721,
-            "rss": 608
-          },
-          "express": {
-            "requests": 3469,
-            "rps": 346.65,
-            "bad": 0,
-            "bytes": 3921674.24,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.1,
-              "p90": 4.19,
-              "p99": 6.62
-            },
-            "cpuMs": 5020,
-            "cpuShare": 0.5013090957541001,
-            "usPerReq": 1447.1029115018737,
-            "bytesPerReq": 1130.4912770250794,
-            "instrPerReq": 2959218.4669933696,
-            "rss": 677
-          }
-        },
-        {
-          "express": {
-            "requests": 3388,
-            "rps": 338.62,
-            "bad": 0,
-            "bytes": 3837788.16,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.06,
-              "p90": 4,
-              "p99": 6.78
-            },
-            "cpuMs": 4910,
-            "cpuShare": 0.4904141200038243,
-            "usPerReq": 1449.232585596222,
-            "bytesPerReq": 1132.75919716647,
-            "instrPerReq": 2976539.532762692,
-            "rss": 677
-          },
-          "fulmine-tuned": {
-            "requests": 3454,
-            "rps": 345.16,
-            "bad": 0,
-            "bytes": 3911188.48,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.42,
-              "p90": 2.78,
-              "p99": 4.49
-            },
-            "cpuMs": 3860,
-            "cpuShare": 0.38547174716630467,
-            "usPerReq": 1117.5448755066589,
-            "bytesPerReq": 1132.3649334105385,
-            "instrPerReq": 3074047.9001158075,
-            "rss": 608
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 3490,
-            "rps": 348.72,
-            "bad": 0,
-            "bytes": 3953131.52,
+            "bytes": 4435476.48,
             "socketErrors": 0,
             "latency": {
               "p50": 1.4,
-              "p90": 2.73,
-              "p99": 4.4
+              "p90": 2.71,
+              "p99": 58.74
             },
-            "cpuMs": 3910,
-            "cpuShare": 0.39043669394587566,
-            "usPerReq": 1120.3438395415474,
-            "bytesPerReq": 1132.702441260745,
-            "instrPerReq": 3074056.58252149,
-            "rss": 608
-          },
-          "express": {
-            "requests": 3409,
-            "rps": 340.56,
+            "cpuMs": 4190,
+            "cpuShare": 0.41841691811635845,
+            "usPerReq": 1069.1502934422047,
+            "bytesPerReq": 1131.787823424343,
+            "instrPerReq": 3332580.821383006,
+            "rss": 597
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 3990,
+            "rps": 398.68,
             "bad": 0,
-            "bytes": 3858759.68,
+            "bytes": 4519362.56,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.08,
-              "p90": 4.18,
-              "p99": 6.85
+              "p50": 1.35,
+              "p90": 2.58,
+              "p99": 4.26
             },
-            "cpuMs": 4950,
-            "cpuShare": 0.49418227476147436,
-            "usPerReq": 1452.038721032561,
-            "bytesPerReq": 1131.933024347316,
-            "instrPerReq": 2966350.0530947493,
-            "rss": 677
+            "cpuMs": 4100,
+            "cpuShare": 0.40941359678250444,
+            "usPerReq": 1027.5689223057643,
+            "bytesPerReq": 1132.6723208020048,
+            "instrPerReq": 3086416.208270677,
+            "rss": 597
+          },
+          "express": {
+            "requests": 3928,
+            "rps": 392.45,
+            "bad": 0,
+            "bytes": 4445962.24,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 2.05,
+              "p90": 4.12,
+              "p99": 7.33
+            },
+            "cpuMs": 5230,
+            "cpuShare": 0.5222148594631054,
+            "usPerReq": 1331.4663951120162,
+            "bytesPerReq": 1131.8641140529533,
+            "instrPerReq": 2965729.335539715,
+            "rss": 662
           }
         },
         {
           "express": {
-            "requests": 3459,
-            "rps": 345.68,
+            "requests": 4094,
+            "rps": 408.89,
             "bad": 0,
-            "bytes": 3911188.48,
+            "bytes": 4634705.92,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.06,
-              "p90": 4.04,
-              "p99": 6.73
+              "p50": 2.08,
+              "p90": 4.29,
+              "p99": 6.95
             },
-            "cpuMs": 5030,
-            "cpuShare": 0.5023399435992885,
-            "usPerReq": 1454.1775079502747,
-            "bytesPerReq": 1130.7280948250939,
-            "instrPerReq": 2960264.0742989304,
-            "rss": 677
+            "cpuMs": 5450,
+            "cpuShare": 0.543981474328208,
+            "usPerReq": 1331.2164142647778,
+            "bytesPerReq": 1132.0727699071813,
+            "instrPerReq": 2963636.0574010746,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 3463,
-            "rps": 346.02,
+            "requests": 3933,
+            "rps": 393.06,
             "bad": 0,
-            "bytes": 3921674.24,
+            "bytes": 4456448,
             "socketErrors": 0,
             "latency": {
               "p50": 1.42,
-              "p90": 2.78,
-              "p99": 4.98
+              "p90": 2.58,
+              "p99": 4.6
             },
-            "cpuMs": 3890,
-            "cpuShare": 0.3884222777945894,
-            "usPerReq": 1123.3034940802772,
-            "bytesPerReq": 1132.4499682356338,
-            "instrPerReq": 3071480.015593416,
-            "rss": 608
+            "cpuMs": 4020,
+            "cpuShare": 0.4014902583322567,
+            "usPerReq": 1022.1205186880244,
+            "bytesPerReq": 1133.0912789219426,
+            "instrPerReq": 3089093.7378591406,
+            "rss": 597
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 3972,
+            "rps": 396.89,
+            "bad": 0,
+            "bytes": 4498391.04,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.41,
+              "p90": 2.59,
+              "p99": 4.51
+            },
+            "cpuMs": 4080,
+            "cpuShare": 0.40742641714512523,
+            "usPerReq": 1027.190332326284,
+            "bytesPerReq": 1132.5254380664653,
+            "instrPerReq": 3089241.4091137964,
+            "rss": 597
+          },
+          "express": {
+            "requests": 3799,
+            "rps": 379.56,
+            "bad": 0,
+            "bytes": 4299161.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.99,
+              "p90": 3.93,
+              "p99": 6.41
+            },
+            "cpuMs": 5040,
+            "cpuShare": 0.5032447530715797,
+            "usPerReq": 1326.6649118188998,
+            "bytesPerReq": 1131.656120031587,
+            "instrPerReq": 2965435.2753356146,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 3929,
+            "rps": 392.56,
+            "bad": 0,
+            "bytes": 4445962.24,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.96,
+              "p90": 3.92,
+              "p99": 6.77
+            },
+            "cpuMs": 5240,
+            "cpuShare": 0.5232041502952756,
+            "usPerReq": 1333.6726902519724,
+            "bytesPerReq": 1131.5760346144057,
+            "instrPerReq": 2964998.905064902,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 4004,
+            "rps": 400.13,
+            "bad": 0,
+            "bytes": 4540334.08,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.44,
+              "p90": 2.64,
+              "p99": 4.48
+            },
+            "cpuMs": 4160,
+            "cpuShare": 0.41544994186735934,
+            "usPerReq": 1038.9610389610389,
+            "bytesPerReq": 1133.9495704295705,
+            "instrPerReq": 3098272.0544455545,
+            "rss": 597
           }
         }
       ],
-      "rate": 350,
+      "rate": 400,
       "summary": {
         "rps": {
-          "express": 700.48,
-          "fulmine-tuned": 898.88,
-          "ratio": 1.2720813637014754
+          "express": 796.73,
+          "fulmine-tuned": 1019.51,
+          "ratio": 1.2743408966784173
         },
         "usPerReq": {
-          "express": 1425.513698630137,
-          "fulmine-tuned": 1110.4935526900845,
-          "ratio": 0.7859633337082442
+          "express": 1254.3903662819869,
+          "fulmine-tuned": 980.0078400627204,
+          "ratio": 0.783969918224299
         },
         "instrPerReq": {
-          "express": 3164889.498425873,
-          "fulmine-tuned": 3234434.460443747
+          "express": 3167756.056725291,
+          "fulmine-tuned": 3233829.5642523365
         },
         "bytesPerReq": {
-          "express": 1131.634581861013,
-          "fulmine-tuned": 1132.8864846045044
+          "express": 1132.3657084503448,
+          "fulmine-tuned": 1132.8544653455388
         },
         "fixed": {
-          "rate": 350,
+          "rate": 400,
           "cpuShare": {
-            "express": 0.5013090957541001,
-            "fulmine-tuned": 0.39043669394587566,
-            "ratio": 0.7860127419726388
+            "express": 0.5232041502952756,
+            "fulmine-tuned": 0.40941359678250444,
+            "ratio": 0.7839945366614555
           },
           "usPerReq": {
-            "express": 1452.038721032561,
-            "fulmine-tuned": 1120.3438395415474
+            "express": 1331.4663951120162,
+            "fulmine-tuned": 1027.5689223057643
           },
           "p50": {
-            "express": 2.08,
-            "fulmine-tuned": 1.42
+            "express": 2.04,
+            "fulmine-tuned": 1.41
           },
           "p99": {
-            "express": 6.78,
-            "fulmine-tuned": 4.49
+            "express": 6.95,
+            "fulmine-tuned": 4.51
           }
         },
         "bad": 0
@@ -2271,7 +2271,7 @@
     {
       "name": "endpoints",
       "what": "GET /api/endpoints, the model menu",
-      "date": "2026-10-28T19:30:50.961Z",
+      "date": "2026-12-18T08:09:33.888Z",
       "check": {
         "seen": {
           "express": {
@@ -2290,425 +2290,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 6561,
-            "rps": 655.61,
+            "requests": 7072,
+            "rps": 706.65,
             "bad": 0,
-            "bytes": 5934940.16,
+            "bytes": 6396313.6,
             "socketErrors": 0,
             "latency": {
-              "p50": 75.04,
-              "p90": 80.2,
-              "p99": 90.37
+              "p50": 68.42,
+              "p90": 74.19,
+              "p99": 167.45
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9983351081872934,
-            "usPerReq": 1524.1579027587259,
-            "bytesPerReq": 904.5785947264137,
-            "instrPerReq": 3101160.553878982,
-            "rss": 677
+            "cpuShare": 0.9983120912529817,
+            "usPerReq": 1414.027149321267,
+            "bytesPerReq": 904.456108597285,
+            "instrPerReq": 3251644.81094457,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 8099,
-            "rps": 809.46,
+            "requests": 8747,
+            "rps": 873.9,
             "bad": 0,
-            "bytes": 7329546.24,
+            "bytes": 7916748.8,
             "socketErrors": 0,
             "latency": {
-              "p50": 59.5,
-              "p90": 65.45,
-              "p99": 163.79
+              "p50": 55.16,
+              "p90": 60.65,
+              "p99": 160.79
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9972241621592947,
+            "usPerReq": 1142.1058648679548,
+            "bytesPerReq": 905.081605121756,
+            "instrPerReq": 3349252.4482679777,
+            "rss": 597
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 8888,
+            "rps": 888.17,
+            "bad": 0,
+            "bytes": 8042577.92,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 54.06,
+              "p90": 60.27,
+              "p99": 158.23
+            },
+            "cpuMs": 9980,
+            "cpuShare": 0.9964391063391487,
+            "usPerReq": 1122.862286228623,
+            "bytesPerReq": 904.8805040504051,
+            "instrPerReq": 3319987.641539154,
+            "rss": 637
+          },
+          "express": {
+            "requests": 7280,
+            "rps": 727.54,
+            "bad": 0,
+            "bytes": 6585057.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 66.56,
+              "p90": 72.16,
+              "p99": 161.49
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9986251747466764,
-            "usPerReq": 1234.7203358439313,
-            "bytesPerReq": 904.9939795036424,
-            "instrPerReq": 3335049.819977775,
-            "rss": 608
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 8321,
-            "rps": 831.07,
-            "bad": 0,
-            "bytes": 7528775.68,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 58.67,
-              "p90": 64.49,
-              "p99": 75.07
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9970455950134148,
-            "usPerReq": 1200.5768537435404,
-            "bytesPerReq": 904.7921740175459,
-            "instrPerReq": 3219610.3088571085,
-            "rss": 655
-          },
-          "express": {
-            "requests": 6572,
-            "rps": 656.52,
-            "bad": 0,
-            "bytes": 5945425.92,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 73.09,
-              "p90": 80.41,
-              "p99": 207.83
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9969112881175374,
-            "usPerReq": 1520.0852099817407,
-            "bytesPerReq": 904.6600608642726,
-            "instrPerReq": 3259284.7396530737,
-            "rss": 677
+            "cpuShare": 0.9982553169389304,
+            "usPerReq": 1373.6263736263736,
+            "bytesPerReq": 904.5408351648352,
+            "instrPerReq": 3239379.846565934,
+            "rss": 662
           }
         },
         {
           "express": {
-            "requests": 6644,
-            "rps": 663.95,
+            "requests": 7309,
+            "rps": 730.48,
             "bad": 0,
-            "bytes": 6008340.48,
+            "bytes": 6606028.8,
             "socketErrors": 0,
             "latency": {
-              "p50": 73.66,
-              "p90": 79.52,
-              "p99": 97.52
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9974118760272015,
-            "usPerReq": 1503.6122817579771,
-            "bytesPerReq": 904.3257796508128,
-            "instrPerReq": 3074938.104304636,
-            "rss": 677
-          },
-          "fulmine-tuned": {
-            "requests": 8248,
-            "rps": 823.93,
-            "bad": 0,
-            "bytes": 7465861.12,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 58.43,
-              "p90": 63.84,
-              "p99": 162.49
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9970830168663889,
-            "usPerReq": 1211.2027158098933,
-            "bytesPerReq": 905.1722987390883,
-            "instrPerReq": 3308789.024490786,
-            "rss": 658
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 8269,
-            "rps": 826.4,
-            "bad": 0,
-            "bytes": 7486832.64,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 58.6,
-              "p90": 65.15,
-              "p99": 76.39
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9976888677195536,
-            "usPerReq": 1208.1267384206071,
-            "bytesPerReq": 905.4096795259402,
-            "instrPerReq": 3196443.8014270165,
-            "rss": 658
-          },
-          "express": {
-            "requests": 6607,
-            "rps": 660.25,
-            "bad": 0,
-            "bytes": 5976883.2,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 73.16,
-              "p90": 79.52,
-              "p99": 192.17
-            },
-            "cpuMs": 9970,
-            "cpuShare": 0.9954243211418203,
-            "usPerReq": 1509.0056001210837,
-            "bytesPerReq": 904.6289087331618,
-            "instrPerReq": 3225700.554109278,
-            "rss": 677
-          }
-        },
-        {
-          "express": {
-            "requests": 6759,
-            "rps": 675.66,
-            "bad": 0,
-            "bytes": 6113198.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 73.31,
-              "p90": 77.67,
-              "p99": 87.27
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9978127931588405,
-            "usPerReq": 1478.029294274301,
-            "bytesPerReq": 904.4530374315727,
-            "instrPerReq": 3071391.054150022,
-            "rss": 677
-          },
-          "fulmine-tuned": {
-            "requests": 8250,
-            "rps": 823.93,
-            "bad": 0,
-            "bytes": 7465861.12,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 58.34,
-              "p90": 64.42,
-              "p99": 160.38
+              "p50": 67.5,
+              "p90": 72.75,
+              "p99": 82.96
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9978750410660633,
-            "usPerReq": 1212.121212121212,
-            "bytesPerReq": 904.9528630303031,
-            "instrPerReq": 3328984.9374545454,
-            "rss": 658
+            "cpuShare": 0.9985694235808307,
+            "usPerReq": 1368.1762210972772,
+            "bytesPerReq": 903.8211520043782,
+            "instrPerReq": 3089088.501436585,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 8910,
+            "rps": 889.86,
+            "bad": 0,
+            "bytes": 8063549.44,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 54.15,
+              "p90": 59.67,
+              "p99": 158.63
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9968914633020266,
+            "usPerReq": 1121.2121212121212,
+            "bytesPerReq": 904.9999371492705,
+            "instrPerReq": 3311812.343097643,
+            "rss": 637
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 8859,
+            "rps": 885.29,
+            "bad": 0,
+            "bytes": 8021606.4,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 54.58,
+              "p90": 60.31,
+              "p99": 161.3
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9974905044026134,
+            "usPerReq": 1127.6667795462242,
+            "bytesPerReq": 905.4753809685067,
+            "instrPerReq": 3314737.0180607294,
+            "rss": 637
+          },
+          "express": {
+            "requests": 7143,
+            "rps": 713.85,
+            "bad": 0,
+            "bytes": 6459228.16,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 68.27,
+              "p90": 74,
+              "p99": 179.62
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9973091092787472,
+            "usPerReq": 1398.5720285594289,
+            "bytesPerReq": 904.2738569228616,
+            "instrPerReq": 3215029.28601428,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 7321,
+            "rps": 731.73,
+            "bad": 0,
+            "bytes": 6616514.56,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 66.11,
+              "p90": 71.54,
+              "p99": 157.62
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9976523650995528,
+            "usPerReq": 1364.5676820106544,
+            "bytesPerReq": 903.7719655784729,
+            "instrPerReq": 3219432.8520693895,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 9195,
+            "rps": 918.89,
+            "bad": 0,
+            "bytes": 8325693.44,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 52.34,
+              "p90": 57.69,
+              "p99": 146.61
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9985162640436446,
+            "usPerReq": 1087.547580206634,
+            "bytesPerReq": 905.4587754214248,
+            "instrPerReq": 3307579.72365416,
+            "rss": 637
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 3169,
-            "rps": 316.54,
+            "requests": 3526,
+            "rps": 352.36,
             "bad": 0,
-            "bytes": 2862612.48,
+            "bytes": 3187671.04,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.36,
-              "p90": 4.78,
-              "p99": 59.08
+              "p50": 2.23,
+              "p90": 4.61,
+              "p99": 86.76
             },
-            "cpuMs": 5170,
-            "cpuShare": 0.5160325236474904,
-            "usPerReq": 1631.42947301988,
-            "bytesPerReq": 903.3172862101609,
-            "instrPerReq": 3303924.584411486,
-            "rss": 677
+            "cpuMs": 5200,
+            "cpuShare": 0.5192570733576964,
+            "usPerReq": 1474.758933635848,
+            "bytesPerReq": 904.0473737946681,
+            "instrPerReq": 3278261.5465116277,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 3249,
-            "rps": 324.64,
+            "requests": 3479,
+            "rps": 347.64,
             "bad": 0,
-            "bytes": 2936012.8,
+            "bytes": 3145728,
             "socketErrors": 0,
             "latency": {
-              "p50": 2,
-              "p90": 3.64,
-              "p99": 100.58
-            },
-            "cpuMs": 4240,
-            "cpuShare": 0.4233278956771941,
-            "usPerReq": 1305.0169282856264,
-            "bytesPerReq": 903.6666051092643,
-            "instrPerReq": 3444864.5238534934,
-            "rss": 658
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 3351,
-            "rps": 334.9,
-            "bad": 0,
-            "bytes": 3030384.64,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.01,
-              "p90": 3.64,
-              "p99": 5.9
-            },
-            "cpuMs": 4150,
-            "cpuShare": 0.4144788249168848,
-            "usPerReq": 1238.4362876753207,
-            "bytesPerReq": 904.322482840943,
-            "instrPerReq": 3127622.6556251864,
-            "rss": 658
-          },
-          "express": {
-            "requests": 3240,
-            "rps": 323.67,
-            "bad": 0,
-            "bytes": 2925527.04,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.39,
-              "p90": 4.92,
-              "p99": 9.68
-            },
-            "cpuMs": 5110,
-            "cpuShare": 0.5101458759726419,
-            "usPerReq": 1577.1604938271605,
-            "bytesPerReq": 902.9404444444444,
-            "instrPerReq": 3009311.6308641974,
-            "rss": 677
-          }
-        },
-        {
-          "express": {
-            "requests": 3277,
-            "rps": 327.43,
-            "bad": 0,
-            "bytes": 2967470.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.4,
-              "p90": 4.81,
-              "p99": 8.32
-            },
-            "cpuMs": 5180,
-            "cpuShare": 0.5172314472407952,
-            "usPerReq": 1580.7140677448886,
-            "bytesPerReq": 905.5447299359171,
-            "instrPerReq": 3006255.7027769303,
-            "rss": 677
-          },
-          "fulmine-tuned": {
-            "requests": 3296,
-            "rps": 329.28,
-            "bad": 0,
-            "bytes": 2977955.84,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 1.99,
-              "p90": 3.55,
-              "p99": 5.87
-            },
-            "cpuMs": 4080,
-            "cpuShare": 0.40733374866806504,
-            "usPerReq": 1237.8640776699028,
-            "bytesPerReq": 903.5060194174757,
-            "instrPerReq": 3126542.015473301,
-            "rss": 658
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 3297,
-            "rps": 329.47,
-            "bad": 0,
-            "bytes": 2988441.6,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 2.01,
-              "p90": 3.51,
-              "p99": 5.91
+              "p50": 1.83,
+              "p90": 3.29,
+              "p99": 70.09
             },
             "cpuMs": 4110,
-            "cpuShare": 0.41044998708441227,
-            "usPerReq": 1246.5878070973613,
-            "bytesPerReq": 906.4123748862603,
-            "instrPerReq": 3132710.3042159537,
-            "rss": 658
-          },
-          "express": {
-            "requests": 3266,
-            "rps": 326.39,
+            "cpuShare": 0.4104022109712725,
+            "usPerReq": 1181.3739580339177,
+            "bytesPerReq": 904.2046565104915,
+            "instrPerReq": 3401666.9540097727,
+            "rss": 637
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 3556,
+            "rps": 355.24,
             "bad": 0,
-            "bytes": 2956984.32,
+            "bytes": 3219128.32,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.35,
-              "p90": 4.71,
-              "p99": 7.43
+              "p50": 1.82,
+              "p90": 3.08,
+              "p99": 5.67
             },
-            "cpuMs": 5160,
-            "cpuShare": 0.5153247152980692,
-            "usPerReq": 1579.9142682180036,
-            "bytesPerReq": 905.3840538885486,
-            "instrPerReq": 3014146.4102878137,
-            "rss": 677
+            "cpuMs": 3990,
+            "cpuShare": 0.3983711238147362,
+            "usPerReq": 1122.0472440944882,
+            "bytesPerReq": 905.2666816647918,
+            "instrPerReq": 3138553.9012935883,
+            "rss": 637
+          },
+          "express": {
+            "requests": 3539,
+            "rps": 353.67,
+            "bad": 0,
+            "bytes": 3198156.8,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 2.2,
+              "p90": 4.33,
+              "p99": 7.01
+            },
+            "cpuMs": 5040,
+            "cpuShare": 0.5033804046646861,
+            "usPerReq": 1424.1311104831873,
+            "bytesPerReq": 903.6894037863802,
+            "instrPerReq": 3009527.528680418,
+            "rss": 662
           }
         },
         {
           "express": {
-            "requests": 3147,
-            "rps": 314.49,
+            "requests": 3467,
+            "rps": 346.5,
             "bad": 0,
-            "bytes": 2841640.96,
+            "bytes": 3135242.24,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.37,
-              "p90": 4.93,
-              "p99": 8.17
+              "p50": 2.24,
+              "p90": 4.49,
+              "p99": 7.81
             },
-            "cpuMs": 5010,
-            "cpuShare": 0.5003406812708037,
-            "usPerReq": 1591.9923736892279,
-            "bytesPerReq": 902.968210994598,
-            "instrPerReq": 3007255.9904671116,
-            "rss": 677
+            "cpuMs": 4990,
+            "cpuShare": 0.4984085389855115,
+            "usPerReq": 1439.2846841649841,
+            "bytesPerReq": 904.3098471300837,
+            "instrPerReq": 3013073.0539371213,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 3350,
-            "rps": 334.84,
+            "requests": 3548,
+            "rps": 354.55,
             "bad": 0,
-            "bytes": 3030384.64,
+            "bytes": 3208642.56,
             "socketErrors": 0,
             "latency": {
-              "p50": 2.01,
-              "p90": 3.6,
-              "p99": 5.38
+              "p50": 1.86,
+              "p90": 3.28,
+              "p99": 5.5
             },
-            "cpuMs": 4150,
-            "cpuShare": 0.4145205130548527,
-            "usPerReq": 1238.8059701492537,
-            "bytesPerReq": 904.5924298507463,
-            "instrPerReq": 3127204.7829850744,
-            "rss": 658
+            "cpuMs": 4080,
+            "cpuShare": 0.40746592227319134,
+            "usPerReq": 1149.943630214205,
+            "bytesPerReq": 904.3524689966179,
+            "instrPerReq": 3138675.280157835,
+            "rss": 637
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 3525,
+            "rps": 352.26,
+            "bad": 0,
+            "bytes": 3187671.04,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.83,
+              "p90": 3.17,
+              "p99": 4.75
+            },
+            "cpuMs": 4000,
+            "cpuShare": 0.3994745702189522,
+            "usPerReq": 1134.7517730496454,
+            "bytesPerReq": 904.3038411347518,
+            "instrPerReq": 3137901.1375886523,
+            "rss": 637
+          },
+          "express": {
+            "requests": 3638,
+            "rps": 363.64,
+            "bad": 0,
+            "bytes": 3292528.64,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 2.23,
+              "p90": 4.3,
+              "p99": 7.37
+            },
+            "cpuMs": 5230,
+            "cpuShare": 0.5224253574966248,
+            "usPerReq": 1437.6030786146234,
+            "bytesPerReq": 905.0381088510171,
+            "instrPerReq": 3017559.5263881255,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 3585,
+            "rps": 358.23,
+            "bad": 0,
+            "bytes": 3240099.84,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 2.24,
+              "p90": 4.52,
+              "p99": 7.84
+            },
+            "cpuMs": 5160,
+            "cpuShare": 0.5152878545106868,
+            "usPerReq": 1439.3305439330543,
+            "bytesPerReq": 903.7935397489539,
+            "instrPerReq": 3014162.537796374,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 3535,
+            "rps": 353.17,
+            "bad": 0,
+            "bytes": 3198156.8,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 1.8,
+              "p90": 3.18,
+              "p99": 5.14
+            },
+            "cpuMs": 3960,
+            "cpuShare": 0.39537982961729495,
+            "usPerReq": 1120.2263083451203,
+            "bytesPerReq": 904.7119660537481,
+            "instrPerReq": 3138071.8639321076,
+            "rss": 637
           }
         }
       ],
-      "rate": 330,
+      "rate": 360,
       "summary": {
         "rps": {
-          "express": 660.25,
-          "fulmine-tuned": 823.93,
-          "ratio": 1.240951878906544
+          "express": 727.54,
+          "fulmine-tuned": 888.17,
+          "ratio": 1.2366801103799618
         },
         "usPerReq": {
-          "express": 1509.0056001210837,
-          "fulmine-tuned": 1211.2027158098933,
-          "ratio": 0.8055286129970902
+          "express": 1373.6263736263736,
+          "fulmine-tuned": 1122.862286228623,
+          "ratio": 0.8076972676346176
         },
         "instrPerReq": {
-          "express": 3101160.553878982,
-          "fulmine-tuned": 3308789.024490786
+          "express": 3219432.8520693895,
+          "fulmine-tuned": 3314737.0180607294
         },
         "bytesPerReq": {
-          "express": 904.5785947264137,
-          "fulmine-tuned": 904.9939795036424
+          "express": 904.2738569228616,
+          "fulmine-tuned": 905.081605121756
         },
         "fixed": {
-          "rate": 330,
+          "rate": 360,
           "cpuShare": {
-            "express": 0.5153247152980692,
-            "fulmine-tuned": 0.4144788249168848,
-            "ratio": 0.8124711860634789
+            "express": 0.5152878545106868,
+            "fulmine-tuned": 0.3994745702189522,
+            "ratio": 0.7903642184736539
           },
           "usPerReq": {
-            "express": 1580.7140677448886,
-            "fulmine-tuned": 1238.8059701492537
+            "express": 1439.2846841649841,
+            "fulmine-tuned": 1134.7517730496454
           },
           "p50": {
-            "express": 2.37,
-            "fulmine-tuned": 2.01
+            "express": 2.23,
+            "fulmine-tuned": 1.83
           },
           "p99": {
-            "express": 8.32,
-            "fulmine-tuned": 5.9
+            "express": 7.81,
+            "fulmine-tuned": 5.5
           }
         },
         "bad": 0
@@ -2717,18 +2717,18 @@
     {
       "name": "convos",
       "what": "GET /api/convos, the sidebar: 25 conversations of 200",
-      "date": "2026-10-28T19:34:24.778Z",
+      "date": "2026-12-18T08:13:07.685Z",
       "check": {
         "seen": {
           "express": {
             "status": 200,
-            "bytes": 1462,
+            "bytes": 1428,
             "type": "application/json; charset=utf-8",
             "encoding": "br"
           },
           "fulmine-tuned": {
             "status": 200,
-            "bytes": 1466,
+            "bytes": 1451,
             "type": "application/json; charset=utf-8",
             "encoding": "br"
           }
@@ -2738,425 +2738,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 3515,
-            "rps": 351.16,
+            "requests": 3708,
+            "rps": 370.49,
             "bad": 0,
-            "bytes": 7602176,
+            "bytes": 7895777.28,
             "socketErrors": 0,
             "latency": {
-              "p50": 135.66,
-              "p90": 155.32,
-              "p99": 308.41
+              "p50": 126.6,
+              "p90": 148.06,
+              "p99": 310.44
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9980451929550777,
-            "usPerReq": 2844.950213371266,
-            "bytesPerReq": 2162.7812233285918,
-            "instrPerReq": 6698194.782645804,
-            "rss": 678
-          },
-          "fulmine-tuned": {
-            "requests": 4237,
-            "rps": 423.33,
-            "bad": 0,
-            "bytes": 9101639.68,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 111.98,
-              "p90": 139.34,
-              "p99": 273.77
-            },
-            "cpuMs": 10000,
-            "cpuShare": 0.9982192588957652,
-            "usPerReq": 2360.160490913382,
-            "bytesPerReq": 2148.1330375265516,
-            "instrPerReq": 6615775.640311541,
-            "rss": 660
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 4253,
-            "rps": 425.05,
-            "bad": 0,
-            "bytes": 9143582.72,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 111.81,
-              "p90": 139.33,
-              "p99": 282.36
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9965048606490539,
-            "usPerReq": 2346.5788854925936,
-            "bytesPerReq": 2149.9136421349635,
-            "instrPerReq": 6596992.642134964,
-            "rss": 660
-          },
-          "express": {
-            "requests": 3499,
-            "rps": 349.68,
-            "bad": 0,
-            "bytes": 7560232.96,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 135.84,
-              "p90": 154.29,
-              "p99": 307.32
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9972754282564202,
-            "usPerReq": 2855.1014575593026,
-            "bytesPerReq": 2160.6838982566446,
-            "instrPerReq": 6693867.019148328,
-            "rss": 678
-          }
-        },
-        {
-          "express": {
-            "requests": 3524,
-            "rps": 352.17,
-            "bad": 0,
-            "bytes": 7623147.52,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 134.18,
-              "p90": 154,
-              "p99": 304.75
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9973637213884435,
-            "usPerReq": 2834.8467650397274,
-            "bytesPerReq": 2163.2087173666287,
-            "instrPerReq": 6724550.851589103,
-            "rss": 678
-          },
-          "fulmine-tuned": {
-            "requests": 4268,
-            "rps": 426.49,
-            "bad": 0,
-            "bytes": 9175040,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 111.31,
-              "p90": 138.75,
-              "p99": 277.4
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9973783812406732,
-            "usPerReq": 2340.674789128397,
-            "bytesPerReq": 2149.7282099343956,
-            "instrPerReq": 6591917.564667291,
-            "rss": 660
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 4227,
-            "rps": 422.19,
-            "bad": 0,
-            "bytes": 9080668.16,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 112.49,
-              "p90": 140.49,
-              "p99": 284.01
-            },
-            "cpuMs": 10000,
-            "cpuShare": 0.9978800074168384,
-            "usPerReq": 2365.744026496333,
-            "bytesPerReq": 2148.253645611545,
-            "instrPerReq": 6552749.931866572,
-            "rss": 660
-          },
-          "express": {
-            "requests": 3540,
-            "rps": 353.78,
-            "bad": 0,
-            "bytes": 7654604.8,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 134.59,
-              "p90": 153.8,
-              "p99": 308.05
-            },
-            "cpuMs": 10000,
-            "cpuShare": 0.9982435112813692,
-            "usPerReq": 2824.858757062147,
-            "bytesPerReq": 2162.317740112994,
-            "instrPerReq": 6604851.38079096,
-            "rss": 678
-          }
-        },
-        {
-          "express": {
-            "requests": 3532,
-            "rps": 352.94,
-            "bad": 0,
-            "bytes": 7633633.28,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 135.11,
-              "p90": 154.57,
-              "p99": 312.49
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.996127700090511,
-            "usPerReq": 2825.59456398641,
-            "bytesPerReq": 2161.277825594564,
-            "instrPerReq": 6642596.99603624,
-            "rss": 678
-          },
-          "fulmine-tuned": {
-            "requests": 4234,
-            "rps": 422.95,
-            "bad": 0,
-            "bytes": 9101639.68,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 112.24,
-              "p90": 140.58,
-              "p99": 280.54
-            },
-            "cpuMs": 10000,
-            "cpuShare": 0.9979394540165971,
-            "usPerReq": 2361.8327822390174,
-            "bytesPerReq": 2149.655096835144,
-            "instrPerReq": 6608287.106518659,
+            "cpuShare": 0.9980189010438163,
+            "usPerReq": 2696.8716289104636,
+            "bytesPerReq": 2129.389773462783,
+            "instrPerReq": 6899960.616774541,
             "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 4575,
+            "rps": 457.24,
+            "bad": 0,
+            "bytes": 9762242.56,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 103.95,
+              "p90": 129.84,
+              "p99": 269.31
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.997569265410118,
+            "usPerReq": 2183.6065573770493,
+            "bytesPerReq": 2133.8235103825136,
+            "instrPerReq": 6603700.466885246,
+            "rss": 638
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 4578,
+            "rps": 457.63,
+            "bad": 0,
+            "bytes": 9772728.32,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 103.8,
+              "p90": 128.08,
+              "p99": 266.77
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9976873029080576,
+            "usPerReq": 2182.175622542595,
+            "bytesPerReq": 2134.715666229795,
+            "instrPerReq": 6629586.93556138,
+            "rss": 638
+          },
+          "express": {
+            "requests": 3827,
+            "rps": 382.49,
+            "bad": 0,
+            "bytes": 8147435.52,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 124.64,
+              "p90": 142.75,
+              "p99": 293.44
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9972971754094672,
+            "usPerReq": 2610.3997909589757,
+            "bytesPerReq": 2128.9353331591324,
+            "instrPerReq": 6582082.775280898,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 3864,
+            "rps": 386.12,
+            "bad": 0,
+            "bytes": 8220835.84,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 123.78,
+              "p90": 141.71,
+              "p99": 292.89
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9982216863332594,
+            "usPerReq": 2587.991718426501,
+            "bytesPerReq": 2127.545507246377,
+            "instrPerReq": 6659895.09989648,
+            "rss": 662
+          },
+          "fulmine-tuned": {
+            "requests": 4544,
+            "rps": 454.09,
+            "bad": 0,
+            "bytes": 9699328,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 102.95,
+              "p90": 131.78,
+              "p99": 269.68
+            },
+            "cpuMs": 9940,
+            "cpuShare": 0.9924192403954437,
+            "usPerReq": 2187.5,
+            "bytesPerReq": 2134.5352112676055,
+            "instrPerReq": 6719670.6771566905,
+            "rss": 638
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 4691,
+            "rps": 468.84,
+            "bad": 0,
+            "bytes": 10013900.8,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 101.26,
+              "p90": 126.54,
+              "p99": 263.26
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9975736398810237,
+            "usPerReq": 2129.6098912811767,
+            "bytesPerReq": 2134.7049243231722,
+            "instrPerReq": 6539435.767640162,
+            "rss": 638
+          },
+          "express": {
+            "requests": 3804,
+            "rps": 380.24,
+            "bad": 0,
+            "bytes": 8095006.72,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 124.49,
+              "p90": 143.7,
+              "p99": 305.24
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9976327276862446,
+            "usPerReq": 2626.1829652996844,
+            "bytesPerReq": 2128.0249001051525,
+            "instrPerReq": 6676649.73659306,
+            "rss": 663
+          }
+        },
+        {
+          "express": {
+            "requests": 3795,
+            "rps": 379.16,
+            "bad": 0,
+            "bytes": 8074035.2,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 125.59,
+              "p90": 141.89,
+              "p99": 300.43
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9970065290144398,
+            "usPerReq": 2632.411067193676,
+            "bytesPerReq": 2127.545507246377,
+            "instrPerReq": 6620060.33254282,
+            "rss": 663
+          },
+          "fulmine-tuned": {
+            "requests": 4618,
+            "rps": 461.6,
+            "bad": 0,
+            "bytes": 9856614.4,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 102.35,
+              "p90": 129.82,
+              "p99": 270.74
+            },
+            "cpuMs": 9930,
+            "cpuShare": 0.9916849028499025,
+            "usPerReq": 2150.281507145951,
+            "bytesPerReq": 2134.3902988306627,
+            "instrPerReq": 6525159.39497618,
+            "rss": 638
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 1789,
-            "rps": 178.78,
+            "requests": 1910,
+            "rps": 190.88,
             "bad": 0,
-            "bytes": 3869245.44,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 5.15,
-              "p90": 10.66,
-              "p99": 154.55
-            },
-            "cpuMs": 5370,
-            "cpuShare": 0.5362085163895121,
-            "usPerReq": 3001.6769144773616,
-            "bytesPerReq": 2162.7978982671884,
-            "instrPerReq": 6671109.397428731,
-            "rss": 679
-          },
-          "fulmine-tuned": {
-            "requests": 1738,
-            "rps": 173.67,
-            "bad": 0,
-            "bytes": 3732930.56,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.14,
-              "p90": 6.79,
-              "p99": 91.1
-            },
-            "cpuMs": 4120,
-            "cpuShare": 0.411384938501867,
-            "usPerReq": 2370.5408515535096,
-            "bytesPerReq": 2147.831162255466,
-            "instrPerReq": 6197513.498273878,
-            "rss": 662
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 1789,
-            "rps": 178.77,
-            "bad": 0,
-            "bytes": 3848273.92,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.14,
-              "p90": 6.26,
-              "p99": 9.44
-            },
-            "cpuMs": 3980,
-            "cpuShare": 0.39745010194969504,
-            "usPerReq": 2224.7065399664616,
-            "bytesPerReq": 2151.075416433762,
-            "instrPerReq": 5505454.922861934,
-            "rss": 662
-          },
-          "express": {
-            "requests": 1754,
-            "rps": 175.26,
-            "bad": 0,
-            "bytes": 3795845.12,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 5.19,
-              "p90": 11.51,
-              "p99": 175.94
-            },
-            "cpuMs": 5350,
-            "cpuShare": 0.5341356139977129,
-            "usPerReq": 3050.171037628278,
-            "bytesPerReq": 2164.107822120867,
-            "instrPerReq": 6715686.83295325,
-            "rss": 680
-          }
-        },
-        {
-          "express": {
-            "requests": 1738,
-            "rps": 173.63,
-            "bad": 0,
-            "bytes": 3753902.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 5.12,
-              "p90": 10.61,
-              "p99": 76.7
-            },
-            "cpuMs": 5070,
-            "cpuShare": 0.5060940913234867,
-            "usPerReq": 2917.1461449942462,
-            "bytesPerReq": 2159.8976294591484,
-            "instrPerReq": 6137094.630609896,
-            "rss": 680
-          },
-          "fulmine-tuned": {
-            "requests": 1762,
-            "rps": 176.01,
-            "bad": 0,
-            "bytes": 3785359.36,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.2,
-              "p90": 7.54,
-              "p99": 120.63
-            },
-            "cpuMs": 4220,
-            "cpuShare": 0.42119286646733617,
-            "usPerReq": 2395.005675368899,
-            "bytesPerReq": 2148.331078320091,
-            "instrPerReq": 6077715.636208854,
-            "rss": 662
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 1809,
-            "rps": 180.76,
-            "bad": 0,
-            "bytes": 3890216.96,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 4.27,
-              "p90": 7.5,
-              "p99": 111.51
-            },
-            "cpuMs": 4470,
-            "cpuShare": 0.4462976070075468,
-            "usPerReq": 2470.978441127695,
-            "bytesPerReq": 2150.4792482034272,
-            "instrPerReq": 6566058.520176893,
-            "rss": 662
-          },
-          "express": {
-            "requests": 1729,
-            "rps": 172.81,
-            "bad": 0,
-            "bytes": 3732930.56,
+            "bytes": 4068474.88,
             "socketErrors": 0,
             "latency": {
               "p50": 4.99,
-              "p90": 10.83,
-              "p99": 159.37
+              "p90": 10.02,
+              "p99": 160.71
             },
-            "cpuMs": 5140,
-            "cpuShare": 0.5133221927963227,
-            "usPerReq": 2972.8166570271833,
-            "bytesPerReq": 2159.0113128976286,
-            "instrPerReq": 6608228.989589358,
-            "rss": 680
+            "cpuMs": 5280,
+            "cpuShare": 0.5272648164757497,
+            "usPerReq": 2764.3979057591623,
+            "bytesPerReq": 2130.091560209424,
+            "instrPerReq": 6614237.516230366,
+            "rss": 663
+          },
+          "fulmine-tuned": {
+            "requests": 1887,
+            "rps": 188.54,
+            "bad": 0,
+            "bytes": 4026531.84,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.96,
+              "p90": 6.95,
+              "p99": 138.02
+            },
+            "cpuMs": 4350,
+            "cpuShare": 0.43429236176741914,
+            "usPerReq": 2305.246422893482,
+            "bytesPerReq": 2133.8271542130365,
+            "instrPerReq": 7059969.588765236,
+            "rss": 639
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 1875,
+            "rps": 187.33,
+            "bad": 0,
+            "bytes": 4005560.32,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.74,
+              "p90": 5.8,
+              "p99": 8.78
+            },
+            "cpuMs": 3770,
+            "cpuShare": 0.3764393841462707,
+            "usPerReq": 2010.6666666666667,
+            "bytesPerReq": 2136.2988373333333,
+            "instrPerReq": 5542207.124266666,
+            "rss": 639
+          },
+          "express": {
+            "requests": 1868,
+            "rps": 186.62,
+            "bad": 0,
+            "bytes": 3974103.04,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.94,
+              "p90": 10.69,
+              "p99": 175.38
+            },
+            "cpuMs": 5180,
+            "cpuShare": 0.5170976345842803,
+            "usPerReq": 2773.019271948608,
+            "bytesPerReq": 2127.464154175589,
+            "instrPerReq": 6610150.153104925,
+            "rss": 663
           }
         },
         {
           "express": {
-            "requests": 1781,
-            "rps": 177.99,
+            "requests": 1805,
+            "rps": 180.37,
             "bad": 0,
-            "bytes": 3848273.92,
+            "bytes": 3837788.16,
             "socketErrors": 0,
             "latency": {
-              "p50": 5.2,
-              "p90": 10.84,
-              "p99": 83.68
+              "p50": 4.79,
+              "p90": 9.73,
+              "p99": 116.29
             },
-            "cpuMs": 5160,
-            "cpuShare": 0.5152500775742759,
-            "usPerReq": 2897.248736664795,
-            "bytesPerReq": 2160.7377428411005,
-            "instrPerReq": 6147023.1403705785,
-            "rss": 680
+            "cpuMs": 4810,
+            "cpuShare": 0.48027740506591804,
+            "usPerReq": 2664.8199445983378,
+            "bytesPerReq": 2126.1984265927977,
+            "instrPerReq": 6199546.449307479,
+            "rss": 663
           },
           "fulmine-tuned": {
-            "requests": 1682,
-            "rps": 168.05,
+            "requests": 1810,
+            "rps": 180.86,
             "bad": 0,
-            "bytes": 3617587.2,
+            "bytes": 3858759.68,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.17,
-              "p90": 7.26,
-              "p99": 122.67
+              "p50": 3.69,
+              "p90": 5.66,
+              "p99": 94.94
             },
-            "cpuMs": 4120,
-            "cpuShare": 0.41130496325889065,
-            "usPerReq": 2449.464922711058,
-            "bytesPerReq": 2150.765279429251,
-            "instrPerReq": 6652187.105231867,
-            "rss": 662
+            "cpuMs": 3830,
+            "cpuShare": 0.3824137929636296,
+            "usPerReq": 2116.022099447514,
+            "bytesPerReq": 2131.9114254143647,
+            "instrPerReq": 6100167.406629834,
+            "rss": 639
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 1845,
+            "rps": 184.38,
+            "bad": 0,
+            "bytes": 3932160,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.75,
+              "p90": 6.25,
+              "p99": 118.96
+            },
+            "cpuMs": 3880,
+            "cpuShare": 0.38747338352953864,
+            "usPerReq": 2102.981029810298,
+            "bytesPerReq": 2131.2520325203254,
+            "instrPerReq": 6098390.009756098,
+            "rss": 639
+          },
+          "express": {
+            "requests": 1847,
+            "rps": 184.59,
+            "bad": 0,
+            "bytes": 3932160,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.68,
+              "p90": 9.24,
+              "p99": 148.62
+            },
+            "cpuMs": 5020,
+            "cpuShare": 0.5013237241220979,
+            "usPerReq": 2717.920952896589,
+            "bytesPerReq": 2128.9442338927993,
+            "instrPerReq": 6587056.0292366,
+            "rss": 663
+          }
+        },
+        {
+          "express": {
+            "requests": 1896,
+            "rps": 189.52,
+            "bad": 0,
+            "bytes": 4037017.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 4.8,
+              "p90": 9.23,
+              "p99": 110.89
+            },
+            "cpuMs": 5010,
+            "cpuShare": 0.5004248117214101,
+            "usPerReq": 2642.4050632911394,
+            "bytesPerReq": 2129.228691983122,
+            "instrPerReq": 6188476.820675106,
+            "rss": 663
+          },
+          "fulmine-tuned": {
+            "requests": 1892,
+            "rps": 189.11,
+            "bad": 0,
+            "bytes": 4037017.6,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 3.78,
+              "p90": 6.12,
+              "p99": 60.38
+            },
+            "cpuMs": 3980,
+            "cpuShare": 0.39753990595746863,
+            "usPerReq": 2103.5940803382664,
+            "bytesPerReq": 2133.7302325581395,
+            "instrPerReq": 6070380.678646934,
+            "rss": 639
           }
         }
       ],
-      "rate": 180,
+      "rate": 190,
       "summary": {
         "rps": {
-          "express": 352.17,
-          "fulmine-tuned": 423.33,
-          "ratio": 1.2055188518054447
+          "express": 380.24,
+          "fulmine-tuned": 457.63,
+          "ratio": 1.2174279987340437
         },
         "usPerReq": {
-          "express": 2834.8467650397274,
-          "fulmine-tuned": 2360.160490913382,
-          "ratio": 0.8295964125560539
+          "express": 2626.1829652996844,
+          "fulmine-tuned": 2182.175622542595,
+          "ratio": 0.8168486806425308
         },
         "instrPerReq": {
-          "express": 6693867.019148328,
-          "fulmine-tuned": 6596992.642134964
+          "express": 6659895.09989648,
+          "fulmine-tuned": 6603700.466885246
         },
         "bytesPerReq": {
-          "express": 2162.317740112994,
-          "fulmine-tuned": 2149.655096835144
+          "express": 2128.0249001051525,
+          "fulmine-tuned": 2134.5352112676055
         },
         "fixed": {
-          "rate": 180,
+          "rate": 190,
           "cpuShare": {
-            "express": 0.5152500775742759,
-            "fulmine-tuned": 0.411384938501867,
-            "ratio": 0.7982627876452847
+            "express": 0.5013237241220979,
+            "fulmine-tuned": 0.38747338352953864,
+            "ratio": 0.7944048669169143
           },
           "usPerReq": {
-            "express": 2972.8166570271833,
-            "fulmine-tuned": 2395.005675368899
+            "express": 2717.920952896589,
+            "fulmine-tuned": 2103.5940803382664
           },
           "p50": {
-            "express": 5.15,
-            "fulmine-tuned": 4.17
+            "express": 4.8,
+            "fulmine-tuned": 3.75
           },
           "p99": {
-            "express": 154.55,
-            "fulmine-tuned": 111.51
+            "express": 148.62,
+            "fulmine-tuned": 94.94
           }
         },
         "bad": 0
@@ -3165,18 +3165,18 @@
     {
       "name": "messages",
       "what": "GET /api/messages/:id, opening a conversation of 20 messages",
-      "date": "2026-10-28T19:37:58.601Z",
+      "date": "2026-12-18T08:16:41.459Z",
       "check": {
         "seen": {
           "express": {
             "status": 200,
-            "bytes": 4287,
+            "bytes": 4308,
             "type": "application/json; charset=utf-8",
             "encoding": "br"
           },
           "fulmine-tuned": {
             "status": 200,
-            "bytes": 4319,
+            "bytes": 4284,
             "type": "application/json; charset=utf-8",
             "encoding": "br"
           }
@@ -3186,425 +3186,425 @@
       "saturation": [
         {
           "express": {
-            "requests": 3521,
-            "rps": 351.81,
+            "requests": 3803,
+            "rps": 379.96,
             "bad": 0,
-            "bytes": 17563648,
+            "bytes": 19052625.92,
             "socketErrors": 0,
             "latency": {
-              "p50": 134.7,
-              "p90": 157.22,
-              "p99": 303.82
+              "p50": 123.3,
+              "p90": 143.34,
+              "p99": 300.1
             },
-            "cpuMs": 9980,
-            "cpuShare": 0.9961747242941401,
-            "usPerReq": 2834.422039193411,
-            "bytesPerReq": 4988.255609201931,
-            "instrPerReq": 8338076.941493894,
-            "rss": 680
-          },
-          "fulmine-tuned": {
-            "requests": 4355,
-            "rps": 435.16,
-            "bad": 0,
-            "bytes": 21778923.52,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 108.35,
-              "p90": 132.27,
-              "p99": 274.19
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9962973083725694,
-            "usPerReq": 2291.6188289322617,
-            "bytesPerReq": 5000.900923076923,
-            "instrPerReq": 7957113.613318025,
+            "cpuMs": 9990,
+            "cpuShare": 0.9970552260340528,
+            "usPerReq": 2626.873520904549,
+            "bytesPerReq": 5009.89374704181,
+            "instrPerReq": 8402868.575335262,
             "rss": 663
+          },
+          "fulmine-tuned": {
+            "requests": 4724,
+            "rps": 472.15,
+            "bad": 0,
+            "bytes": 23467130.88,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 98.07,
+              "p90": 129.12,
+              "p99": 258.68
+            },
+            "cpuMs": 9950,
+            "cpuShare": 0.9935899615112533,
+            "usPerReq": 2106.2658763759528,
+            "bytesPerReq": 4967.639898391194,
+            "instrPerReq": 8118467.020956816,
+            "rss": 641
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 4358,
-            "rps": 435.25,
+            "requests": 4731,
+            "rps": 472.63,
             "bad": 0,
-            "bytes": 21799895.04,
+            "bytes": 23498588.16,
             "socketErrors": 0,
             "latency": {
-              "p50": 108.34,
-              "p90": 132.79,
-              "p99": 273.94
+              "p50": 99.61,
+              "p90": 122.74,
+              "p99": 260.37
             },
-            "cpuMs": 9990,
-            "cpuShare": 0.9968440038579042,
-            "usPerReq": 2292.3359339146396,
-            "bytesPerReq": 5002.270546122074,
-            "instrPerReq": 8018706.888480955,
-            "rss": 664
+            "cpuMs": 10010,
+            "cpuShare": 0.9991747835426303,
+            "usPerReq": 2115.831748044811,
+            "bytesPerReq": 4966.938947368421,
+            "instrPerReq": 7994979.792855633,
+            "rss": 641
           },
           "express": {
-            "requests": 3448,
-            "rps": 344.46,
+            "requests": 3725,
+            "rps": 372.24,
             "bad": 0,
-            "bytes": 17196646.4,
+            "bytes": 18654167.04,
             "socketErrors": 0,
             "latency": {
-              "p50": 137.49,
-              "p90": 162.01,
-              "p99": 317.26
+              "p50": 124.15,
+              "p90": 161.22,
+              "p99": 299.92
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9977284247024625,
-            "usPerReq": 2900.232018561485,
-            "bytesPerReq": 4987.426450116009,
-            "instrPerReq": 8485759.82337587,
-            "rss": 680
+            "cpuShare": 0.9981696980480103,
+            "usPerReq": 2684.5637583892617,
+            "bytesPerReq": 5007.830077852349,
+            "instrPerReq": 8595429.11033557,
+            "rss": 654
           }
         },
         {
           "express": {
-            "requests": 3447,
-            "rps": 344.41,
+            "requests": 3770,
+            "rps": 376.66,
             "bad": 0,
-            "bytes": 17196646.4,
+            "bytes": 18884853.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 135.99,
-              "p90": 161.66,
-              "p99": 313.4
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9961246684054332,
-            "usPerReq": 2895.271250362634,
-            "bytesPerReq": 4988.87333913548,
-            "instrPerReq": 8619100.944009284,
-            "rss": 672
-          },
-          "fulmine-tuned": {
-            "requests": 4224,
-            "rps": 422.16,
-            "bad": 0,
-            "bytes": 21128806.4,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 110.63,
-              "p90": 143.21,
-              "p99": 301.71
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9974707206825505,
-            "usPerReq": 2365.056818181818,
-            "bytesPerReq": 5002.084848484848,
-            "instrPerReq": 8036243.71969697,
-            "rss": 665
-          }
-        },
-        {
-          "fulmine-tuned": {
-            "requests": 4290,
-            "rps": 428.74,
-            "bad": 0,
-            "bytes": 21453864.96,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 109.56,
-              "p90": 135.47,
-              "p99": 278.14
-            },
-            "cpuMs": 9980,
-            "cpuShare": 0.9964999511847317,
-            "usPerReq": 2326.3403263403266,
-            "bytesPerReq": 5000.900923076923,
-            "instrPerReq": 8019422.343356644,
-            "rss": 665
-          },
-          "express": {
-            "requests": 3381,
-            "rps": 337.71,
-            "bad": 0,
-            "bytes": 16861102.08,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 138.47,
-              "p90": 183.66,
-              "p99": 358.95
-            },
-            "cpuMs": 9990,
-            "cpuShare": 0.9966126852712551,
-            "usPerReq": 2954.7471162377997,
-            "bytesPerReq": 4987.016291038154,
-            "instrPerReq": 8577162.587104406,
-            "rss": 678
-          }
-        },
-        {
-          "express": {
-            "requests": 3497,
-            "rps": 349.35,
-            "bad": 0,
-            "bytes": 17437818.88,
-            "socketErrors": 0,
-            "latency": {
-              "p50": 135.95,
-              "p90": 157.34,
-              "p99": 323.17
+              "p50": 125.52,
+              "p90": 146.67,
+              "p99": 298.56
             },
             "cpuMs": 10000,
-            "cpuShare": 0.9978477166153464,
-            "usPerReq": 2859.593937660852,
-            "bytesPerReq": 4986.508115527595,
-            "instrPerReq": 8504719.042893909,
-            "rss": 670
+            "cpuShare": 0.9980330884654417,
+            "usPerReq": 2652.5198938992044,
+            "bytesPerReq": 5009.2450291777195,
+            "instrPerReq": 8481875.64535809,
+            "rss": 662
           },
           "fulmine-tuned": {
-            "requests": 4332,
-            "rps": 432.85,
+            "requests": 4608,
+            "rps": 460.51,
             "bad": 0,
-            "bytes": 21663580.16,
+            "bytes": 22890414.08,
             "socketErrors": 0,
             "latency": {
-              "p50": 108.6,
-              "p90": 134,
-              "p99": 280.89
+              "p50": 100.5,
+              "p90": 127.08,
+              "p99": 265.45
             },
             "cpuMs": 9990,
-            "cpuShare": 0.9972657913884171,
-            "usPerReq": 2306.094182825485,
-            "bytesPerReq": 5000.826445060018,
-            "instrPerReq": 8007417.57132964,
-            "rss": 665
+            "cpuShare": 0.997502627558972,
+            "usPerReq": 2167.96875,
+            "bytesPerReq": 4967.537777777778,
+            "instrPerReq": 8136711.185329861,
+            "rss": 642
+          }
+        },
+        {
+          "fulmine-tuned": {
+            "requests": 4725,
+            "rps": 472.16,
+            "bad": 0,
+            "bytes": 23467130.88,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 100.04,
+              "p90": 121.65,
+              "p99": 259.38
+            },
+            "cpuMs": 10000,
+            "cpuShare": 0.9984128082823144,
+            "usPerReq": 2116.4021164021165,
+            "bytesPerReq": 4966.588546031746,
+            "instrPerReq": 7941944.744761905,
+            "rss": 642
+          },
+          "express": {
+            "requests": 3644,
+            "rps": 364.04,
+            "bad": 0,
+            "bytes": 18255708.16,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 127.55,
+              "p90": 162.03,
+              "p99": 307.1
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9969001373265447,
+            "usPerReq": 2741.4928649835347,
+            "bytesPerReq": 5009.799165751921,
+            "instrPerReq": 8680226.834248079,
+            "rss": 662
+          }
+        },
+        {
+          "express": {
+            "requests": 3692,
+            "rps": 369.05,
+            "bad": 0,
+            "bytes": 18496880.64,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 126.98,
+              "p90": 157.64,
+              "p99": 304.27
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9975075232586735,
+            "usPerReq": 2705.8504875406284,
+            "bytesPerReq": 5009.989339111593,
+            "instrPerReq": 8523027.151950162,
+            "rss": 660
+          },
+          "fulmine-tuned": {
+            "requests": 4650,
+            "rps": 464.76,
+            "bad": 0,
+            "bytes": 23100129.28,
+            "socketErrors": 0,
+            "latency": {
+              "p50": 99.78,
+              "p90": 130.8,
+              "p99": 269.31
+            },
+            "cpuMs": 9990,
+            "cpuShare": 0.9975942704603957,
+            "usPerReq": 2148.3870967741937,
+            "bytesPerReq": 4967.769737634409,
+            "instrPerReq": 8129033.281935484,
+            "rss": 642
           }
         }
       ],
       "fixed": [
         {
           "express": {
-            "requests": 1667,
-            "rps": 166.61,
+            "requests": 1832,
+            "rps": 183.01,
             "bad": 0,
-            "bytes": 8315207.68,
+            "bytes": 9175040,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.64,
-              "p90": 10.92,
-              "p99": 183.71
+              "p50": 4.38,
+              "p90": 9.21,
+              "p99": 164.62
             },
-            "cpuMs": 5110,
-            "cpuShare": 0.5102989936483678,
-            "usPerReq": 3065.386922615477,
-            "bytesPerReq": 4988.1269826034795,
-            "instrPerReq": 8232910.059988002,
-            "rss": 671
+            "cpuMs": 5180,
+            "cpuShare": 0.5170529784841067,
+            "usPerReq": 2827.5109170305677,
+            "bytesPerReq": 5008.209606986899,
+            "instrPerReq": 8133623.238537118,
+            "rss": 660
           },
           "fulmine-tuned": {
-            "requests": 1646,
-            "rps": 164.46,
+            "requests": 1873,
+            "rps": 187.05,
             "bad": 0,
-            "bytes": 8231321.6,
+            "bytes": 9300869.12,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.45,
-              "p90": 5.59,
-              "p99": 113.14
+              "p50": 3.26,
+              "p90": 5.78,
+              "p99": 76.53
             },
-            "cpuMs": 3960,
-            "cpuShare": 0.3953524390748059,
-            "usPerReq": 2405.832320777643,
-            "bytesPerReq": 5000.802916160389,
-            "instrPerReq": 7698155.027946537,
-            "rss": 665
+            "cpuMs": 4080,
+            "cpuShare": 0.407145621809178,
+            "usPerReq": 2178.323545114789,
+            "bytesPerReq": 4965.760341697811,
+            "instrPerReq": 7573855.745862253,
+            "rss": 642
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 1607,
-            "rps": 160.57,
+            "requests": 1937,
+            "rps": 193.5,
             "bad": 0,
-            "bytes": 8042577.92,
+            "bytes": 9625927.68,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.38,
-              "p90": 5.14,
-              "p99": 8.43
+              "p50": 3.22,
+              "p90": 5.72,
+              "p99": 122.3
             },
-            "cpuMs": 3650,
-            "cpuShare": 0.36447480030502316,
-            "usPerReq": 2271.313005600498,
-            "bytesPerReq": 5004.715569383945,
-            "instrPerReq": 7030066.209085252,
-            "rss": 665
+            "cpuMs": 4370,
+            "cpuShare": 0.4362225137214728,
+            "usPerReq": 2256.0660815694373,
+            "bytesPerReq": 4969.5031905007745,
+            "instrPerReq": 7925043.628291172,
+            "rss": 642
           },
           "express": {
-            "requests": 1660,
-            "rps": 165.88,
+            "requests": 1867,
+            "rps": 186.5,
             "bad": 0,
-            "bytes": 8283750.4,
+            "bytes": 9353297.92,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.95,
-              "p90": 11.64,
-              "p99": 182.97
+              "p50": 4.35,
+              "p90": 9.87,
+              "p99": 147.6
             },
-            "cpuMs": 5340,
-            "cpuShare": 0.5331670325585507,
-            "usPerReq": 3216.867469879518,
-            "bytesPerReq": 4990.211084337349,
-            "instrPerReq": 8188206.668072289,
-            "rss": 672
+            "cpuMs": 5240,
+            "cpuShare": 0.5230334050821421,
+            "usPerReq": 2806.6416711301554,
+            "bytesPerReq": 5009.800707016604,
+            "instrPerReq": 8078877.48044992,
+            "rss": 660
           }
         },
         {
           "express": {
-            "requests": 1602,
-            "rps": 160.11,
+            "requests": 1821,
+            "rps": 181.98,
             "bad": 0,
-            "bytes": 7990149.12,
+            "bytes": 9122611.2,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.56,
-              "p90": 8.82,
-              "p99": 129.94
+              "p50": 4.34,
+              "p90": 10.82,
+              "p99": 132.2
             },
-            "cpuMs": 4930,
-            "cpuShare": 0.49233238900932225,
-            "usPerReq": 3077.4032459425716,
-            "bytesPerReq": 4987.608689138577,
-            "instrPerReq": 8239796.082397004,
-            "rss": 672
+            "cpuMs": 5120,
+            "cpuShare": 0.5112643714515069,
+            "usPerReq": 2811.6419549697966,
+            "bytesPerReq": 5009.671169686985,
+            "instrPerReq": 8139473.714991762,
+            "rss": 660
           },
           "fulmine-tuned": {
-            "requests": 1707,
-            "rps": 170.59,
+            "requests": 1797,
+            "rps": 179.52,
             "bad": 0,
-            "bytes": 8535408.64,
+            "bytes": 8923381.76,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.51,
-              "p90": 6.35,
-              "p99": 111.11
+              "p50": 3.23,
+              "p90": 6.31,
+              "p99": 134.83
             },
-            "cpuMs": 4250,
-            "cpuShare": 0.424394511639459,
-            "usPerReq": 2489.7480960749854,
-            "bytesPerReq": 5000.2393907439955,
-            "instrPerReq": 8142074.448154657,
-            "rss": 665
+            "cpuMs": 4240,
+            "cpuShare": 0.4232424734259426,
+            "usPerReq": 2359.4880356149138,
+            "bytesPerReq": 4965.710495269894,
+            "instrPerReq": 8612858.566499721,
+            "rss": 642
           }
         },
         {
           "fulmine-tuned": {
-            "requests": 1645,
-            "rps": 164.4,
+            "requests": 1814,
+            "rps": 181.27,
             "bad": 0,
-            "bytes": 8231321.6,
+            "bytes": 9007267.84,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.46,
-              "p90": 6.24,
-              "p99": 50.69
+              "p50": 3.28,
+              "p90": 8.14,
+              "p99": 130
             },
-            "cpuMs": 3940,
-            "cpuShare": 0.3934543880653766,
-            "usPerReq": 2395.1367781155013,
-            "bytesPerReq": 5003.842917933131,
-            "instrPerReq": 7668208.50881459,
-            "rss": 665
+            "cpuMs": 4480,
+            "cpuShare": 0.44734446133688305,
+            "usPerReq": 2469.6802646086,
+            "bytesPerReq": 4965.4177728776185,
+            "instrPerReq": 9090785.29878721,
+            "rss": 642
           },
           "express": {
-            "requests": 1680,
-            "rps": 167.85,
+            "requests": 1776,
+            "rps": 177.46,
             "bad": 0,
-            "bytes": 8378122.24,
+            "bytes": 8891924.48,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.65,
-              "p90": 10.28,
-              "p99": 161.38
+              "p50": 4.38,
+              "p90": 9.56,
+              "p99": 159.21
             },
-            "cpuMs": 5130,
-            "cpuShare": 0.5121208987449156,
-            "usPerReq": 3053.5714285714284,
-            "bytesPerReq": 4986.9775238095235,
-            "instrPerReq": 8183282.674404762,
-            "rss": 672
+            "cpuMs": 5160,
+            "cpuShare": 0.5151849841555082,
+            "usPerReq": 2905.4054054054054,
+            "bytesPerReq": 5006.714234234235,
+            "instrPerReq": 8578634.712274775,
+            "rss": 660
           }
         },
         {
           "express": {
-            "requests": 1662,
-            "rps": 166.14,
+            "requests": 1784,
+            "rps": 178.31,
             "bad": 0,
-            "bytes": 8294236.16,
+            "bytes": 8944353.28,
             "socketErrors": 0,
             "latency": {
-              "p50": 4.58,
-              "p90": 9.45,
-              "p99": 124.66
+              "p50": 4.23,
+              "p90": 9.91,
+              "p99": 149.8
             },
-            "cpuMs": 5080,
-            "cpuShare": 0.5074177768677575,
-            "usPerReq": 3056.558363417569,
-            "bytesPerReq": 4990.515138387485,
-            "instrPerReq": 8190911.400722021,
-            "rss": 672
+            "cpuMs": 5170,
+            "cpuShare": 0.5163330462532512,
+            "usPerReq": 2897.982062780269,
+            "bytesPerReq": 5013.650941704035,
+            "instrPerReq": 8640900.31838565,
+            "rss": 660
           },
           "fulmine-tuned": {
-            "requests": 1666,
-            "rps": 166.45,
+            "requests": 1886,
+            "rps": 188.42,
             "bad": 0,
-            "bytes": 8336179.2,
+            "bytes": 9363783.68,
             "socketErrors": 0,
             "latency": {
-              "p50": 3.47,
-              "p90": 6.2,
-              "p99": 56.38
+              "p50": 3.26,
+              "p90": 6.33,
+              "p99": 106.34
             },
-            "cpuMs": 3990,
-            "cpuShare": 0.3983477476685457,
-            "usPerReq": 2394.9579831932774,
-            "bytesPerReq": 5003.709003601441,
-            "instrPerReq": 7676937.953781513,
-            "rss": 665
+            "cpuMs": 4430,
+            "cpuShare": 0.442259785860296,
+            "usPerReq": 2348.8865323435843,
+            "bytesPerReq": 4964.890604453871,
+            "instrPerReq": 8505989.237539766,
+            "rss": 642
           }
         }
       ],
-      "rate": 170,
+      "rate": 190,
       "summary": {
         "rps": {
-          "express": 344.46,
-          "fulmine-tuned": 432.85,
-          "ratio": 1.239015314154859
+          "express": 372.24,
+          "fulmine-tuned": 472.15,
+          "ratio": 1.2593415526351441
         },
         "usPerReq": {
-          "express": 2895.271250362634,
-          "fulmine-tuned": 2306.094182825485,
-          "ratio": 0.8064411357340721
+          "express": 2684.5637583892617,
+          "fulmine-tuned": 2116.4021164021165,
+          "ratio": 0.793978494623656
         },
         "instrPerReq": {
-          "express": 8504719.042893909,
-          "fulmine-tuned": 8018706.888480955
+          "express": 8523027.151950162,
+          "fulmine-tuned": 8118467.020956816
         },
         "bytesPerReq": {
-          "express": 4987.426450116009,
-          "fulmine-tuned": 5000.900923076923
+          "express": 5009.799165751921,
+          "fulmine-tuned": 4967.537777777778
         },
         "fixed": {
-          "rate": 170,
+          "rate": 190,
           "cpuShare": {
-            "express": 0.5102989936483678,
-            "fulmine-tuned": 0.3953524390748059,
-            "ratio": 0.7747466563636449
+            "express": 0.5163330462532512,
+            "fulmine-tuned": 0.4362225137214728,
+            "ratio": 0.8340241932596337
           },
           "usPerReq": {
-            "express": 3065.386922615477,
-            "fulmine-tuned": 2395.1367781155013
+            "express": 2827.5109170305677,
+            "fulmine-tuned": 2348.8865323435843
           },
           "p50": {
-            "express": 4.64,
-            "fulmine-tuned": 3.46
+            "express": 4.35,
+            "fulmine-tuned": 3.26
           },
           "p99": {
-            "express": 161.38,
-            "fulmine-tuned": 56.38
+            "express": 149.8,
+            "fulmine-tuned": 122.3
           }
         },
         "bad": 0
@@ -3614,11 +3614,11 @@
   "memory": {
     "express": {
       "idle": 425,
-      "afterLoad": 672
+      "afterLoad": 660
     },
     "fulmine-tuned": {
       "idle": 468,
-      "afterLoad": 665
+      "afterLoad": 642
     }
   }
 }

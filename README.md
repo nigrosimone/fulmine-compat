@@ -15,7 +15,7 @@ application with a database, twenty middlewares and a session check on every req
 
 ## Results
 
-The tests on fulmine 5.22.0, the endpoints on fulmine 5.25.7 against Express 5.3.0, October 2026.
+The tests on fulmine 5.22.0, the endpoints on fulmine 5.34.5 against Express 5.3.0, December 2026.
 
 ### Their tests
 
@@ -46,43 +46,46 @@ commit their submodule points to.
 
 ### Their endpoints
 
-Measured on GitHub's ARM runners (Neoverse N2, one core for the server), Node 24, fulmine 5.25.12
+Measured on GitHub's ARM runners (Neoverse N2, one core for the server), Node 24, fulmine 5.34.5
 against Express 5.3.0, the median of three runs on three machines, how in Part 2. Express 5.3.0 is the newest in the range both projects ask for, and
 `bench/setup.sh` puts it in their lockfile. CPU per request, summed over a day of use of one active
 user, the mix in [`bench/cost.mjs`](bench/cost.mjs):
 
 | | Actual Budget | LibreChat |
 | --- | ---: | ---: |
-| Express | 60.4 ms | 62.6 ms |
-| fulmine, no change | 49.1 ms, **-19%** | 59.0 ms, **-6%** |
-| fulmine and the patch | 48.9 ms, **-19%** | 46.4 ms, **-26%** |
+| Express | 73.2 ms | 60.7 ms |
+| fulmine, no change | 61.5 ms, **-16%** | 56.3 ms, **-7%** |
+| fulmine and the patch | 60.7 ms, **-17%** | 46.6 ms, **-23%** |
 | the patch | [1 line, and 2 at build](patches/actual.diff) | [5 lines](patches/librechat.diff) |
 
-The three runs agree within 1% on each of these figures. Until October 21 they came from one Oracle
-Cloud A1 machine (Neoverse N1), which is gone now: there fulmine 5.25.7 was -16% and -15% on Actual,
+The three runs agree within 1% on each of these figures, but LibreChat without the patch, where they
+go from -3% to -8%. On October 28, with fulmine 5.25.12, it was -19% and -19% on Actual, -6% and -26%
+on LibreChat. Actual's sync answers are larger in this run on both servers (13.3 KB against 7.8 KB
+for the idle sync), so the app takes a bigger part of the day: endpoint by endpoint the ratios moved
+3% at most. Until October 21 they came from one Oracle Cloud A1 machine (Neoverse N1), which is gone now: there fulmine 5.25.7 was -16% and -15% on Actual,
 -1% and -26% on LibreChat. The milliseconds are lower here because the core is faster, the
 percentages are what carries over.
 
 Endpoint by endpoint, CPU per request against Express:
 
-- Where the framework is the work, the gain is large: the health check 2.9x on Actual and 3.5x on
-  LibreChat, Actual's `index.html` 8.2x, a returning browser revalidating Actual's bundle 2.2x.
+- Where the framework is the work, the gain is large: the health check 3.0x on Actual and 3.6x on
+  LibreChat, Actual's `index.html` 8.1x, a returning browser revalidating Actual's bundle 2.3x.
 - Where a database is the work, it is smaller and still there: 1.05x to 1.40x on Actual's SQLite
-  endpoints, 1.04x to 1.09x on LibreChat's MongoDB ones, and 1.22x to 1.28x on LibreChat's with the
+  endpoints, 1.04x to 1.08x on LibreChat's MongoDB ones, and 1.20x to 1.26x on LibreChat's with the
   patch.
-- With the patch, the web app itself: Actual's main bundle 35x, since it goes out as a 216 KB brotli
+- With the patch, the web app itself: Actual's main bundle 37x, since it goes out as a 216 KB brotli
   twin instead of 1.16 MB of plain JavaScript, and LibreChat's 11x.
 
-The noise of the machines, Express against a second Express in the same job, is under 2.5% on
-every endpoint but Actual's plain 1.2 MB bundle, where it reaches 6%. So everything above is a
-result, LibreChat's -6% without the patch too. Every table, with req/s, latency and bytes, one per
-run: [run 1](results/bench/run-1/report.md), [run 2](results/bench/run-2/report.md),
+The noise of the machines, Express against a second Express in the same job, is under 2% on
+LibreChat and under 5% on Actual, where the plain 1.2 MB bundle and its 304 move the most. So
+everything above is a result, LibreChat's -7% without the patch too, if with the widest spread.
+Every table, with req/s, latency and bytes, one per run: [run 1](results/bench/run-1/report.md), [run 2](results/bench/run-2/report.md),
 [run 3](results/bench/run-3/report.md).
 
 **What it is worth in money** depends on scale, and these servers are light: a million active users
-a day on Fargate ARM is about one task and a half, $480 to $500 a year of compute. Without a
-change, fulmine takes 19% of that on Actual and 6% on LibreChat. With the patch, 19% to 26%, and the
-total bill with outbound traffic falls 16% (LibreChat) and 30% (Actual), most of it from the web app
+a day on Fargate ARM is about one task and a half, $490 to $590 a year of compute. Without a
+change, fulmine takes 16% of that on Actual and 7% on LibreChat. With the patch, 17% to 23%, and the
+total bill with outbound traffic falls 15% (LibreChat) and 22% (Actual), most of it from the web app
 going out compressed. That last part is not fulmine's alone: Express serves precompressed files
 too through a plugin, which LibreChat already uses with gzip. What fulmine adds is doing it with one
 option, and spending less CPU per file. `node bench/cost.mjs` prints the year for 10 thousand to 1
